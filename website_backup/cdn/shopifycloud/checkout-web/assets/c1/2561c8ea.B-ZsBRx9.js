@@ -1,0 +1,1 @@
+import"./app.BmpSu6Yf.js";import{vt as e}from"./630ba094.DAX3Suwl.js";function t(){return e(`span`,{"aria-hidden":`true`,className:`yh3r740`,children:`·`})}export{t};

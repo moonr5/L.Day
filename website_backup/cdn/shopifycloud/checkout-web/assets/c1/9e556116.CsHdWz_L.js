@@ -1,0 +1,1 @@
+import{Cx as e}from"./6ec9a0fa.-xMijuYq.js";function t({method:t,marketDrivenShippingEnabled:n}){if(n)return e(t)}export{t};

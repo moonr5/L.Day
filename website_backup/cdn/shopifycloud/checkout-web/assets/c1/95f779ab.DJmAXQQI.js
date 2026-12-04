@@ -1,0 +1,1 @@
+function e({mobileCheckoutSdk:e}){if(!e.enabled)return`light`;let t=e.config?.colorScheme;return t===`DARK`?`dark`:e.variant.isStandard()&&t===`AUTOMATIC`?`automatic`:`light`}function t({client:t,mobileCheckoutSdk:n}){let r=e({mobileCheckoutSdk:n});return r===`automatic`?t.prefersDarkMode.value:r===`dark`}export{t as n,e as t};

@@ -1,0 +1,1 @@
+import{Pt as e}from"./630ba094.DAX3Suwl.js";import{Ik as t,kl as n}from"./6ec9a0fa.-xMijuYq.js";function r(){let{checkout:{negotiator:n}}=t(),{paymentLines:r}=n.parts;return i(e(()=>r.value.map(e=>e.method)))}function i(r){let i=t();return e(()=>n({...i,paymentMethods:r}))}export{i as n,r as t};

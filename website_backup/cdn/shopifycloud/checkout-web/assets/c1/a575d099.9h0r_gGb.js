@@ -1,0 +1,1 @@
+var e={borderRadius:`Iclgp`};export{e as t};

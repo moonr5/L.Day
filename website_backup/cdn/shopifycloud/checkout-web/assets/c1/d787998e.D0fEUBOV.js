@@ -1,0 +1,1 @@
+import{en as e,qt as t,vt as n}from"./630ba094.DAX3Suwl.js";import{$h as r,F as i}from"./6ec9a0fa.-xMijuYq.js";function a(a){let o=t(),s=e(()=>a.map(e=>({node:e,target:`purchase.checkout.cart-line-item.render-after`})),[a]),c=i(s);return e=>c.value.map(t=>n(r,{customizations:[t],options:{stableId:e},idNamespace:`${o}-${e}-${t.key}`},t.key))}export{a as t};

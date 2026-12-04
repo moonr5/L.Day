@@ -1,0 +1,1 @@
+import{Ik as e}from"./6ec9a0fa.-xMijuYq.js";function t(){let{client:t}=e();return t.unstable_getSerialization(`preloaded`)===!0}export{t};
