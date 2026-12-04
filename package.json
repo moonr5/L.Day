@@ -1,0 +1,20 @@
+{
+  "name": "lday-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "L.DAY preloved luxury shop with product admin",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --watch --env-file-if-exists=.env server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "multer": "^2.5.0"
+  }
+}

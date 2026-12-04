@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin | L.DAY</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/png" href="/images/brand/lday-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="/css/lday.css">
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script src="/admin/admin.js" defer></script>
+</head>
+<body class="admin">
+  <section class="admin-login" id="login-view" hidden>
+    <form class="admin-login__card" id="login-form">
+      <img src="/images/brand/lday-logo-black.png" alt="L.DAY" width="902" height="384">
+      <h1>Shop admin</h1>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <p class="admin-error" id="login-error" role="alert"></p>
+      <button class="btn btn--block" type="submit">Sign in</button>
+      <a class="fine-print" href="/">← Back to the shop</a>
+    </form>
+  </section>
+
+  <div class="admin-shell" id="app-view" hidden>
+    <aside class="admin-side">
+      <a class="admin-side__logo" href="#/products"><img src="/images/brand/lday-logo-white.png" alt="L.DAY admin" width="902" height="384"></a>
+      <nav aria-label="Admin">
+        <a href="#/products" data-nav="products">Products</a>
+        <a href="#/products/new" data-nav="new">Add product</a>
+        <a href="#/settings" data-nav="settings">Shop settings</a>
+        <a href="/" target="_blank" rel="noopener">View shop ↗</a>
+      </nav>
+      <button class="admin-side__logout" type="button" id="logout">Sign out</button>
+    </aside>
+    <main class="admin-main" id="view" tabindex="-1"></main>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
