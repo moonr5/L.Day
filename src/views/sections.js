@@ -97,14 +97,14 @@ function productGrid(products, money) {
 }
 
 function hero(settings, image) {
-  const buttonStyle = image ? "btn--white" : "btn--primary";
+  const align = image ? "align--middle-right-desktop" : "align--bottom-left-desktop";
   const content = `
-    <div class="hero__content__wrapper frame__item align--bottom-left-desktop align--bottom-center-mobile">
+    <div class="hero__content__wrapper frame__item ${align} align--bottom-center-mobile">
       <div class="hero__content hero__content--transparent">
         <h2 class="hero__title heading-large">${esc(settings.shopName)}</h2>
         <h5 class="hero__description body-x-small">${esc(settings.tagline)}</h5>
         <div class="hero__button-group"><div class="hero__button">
-          <a class="btn btn--solid ${buttonStyle}" href="/shop"><span>Shop the collection</span></a>
+          <a class="btn btn--solid btn--primary" href="/shop"><span>Shop the collection</span></a>
         </div></div>
       </div>
     </div>`;
@@ -130,9 +130,9 @@ function hero(settings, image) {
 <div class="index-hero slideshow image-height four-fifty-height-hero--mobile section-padding color-scheme-6" data-section-type="slideshow" style="--PT: 0px; --PB: 0px; --hero-content-width: 100%;">
   <div class="wrapper--full">
     <div class="slideshow__slider slideshow__slider--slide">
-      <div class="slideshow__slide frame image-height four-fifty-height-hero--mobile is-selected" style="--text: #ffffff;">
+      <div class="slideshow__slide frame image-height four-fifty-height-hero--mobile is-selected" style="--text: var(--lday-ink);">
         <a class="hero__image frame__item" href="/shop" aria-label="Shop the collection">
-          <div class="image__hero__frame image-height four-fifty-height-hero--mobile" style="--aspect-ratio: 2.4; --aspect-ratio-mobile: 0.8;">
+          <div class="image__hero__frame image-height four-fifty-height-hero--mobile" style="--aspect-ratio: 1.85; --aspect-ratio-mobile: 0.8;">
             <div class="image__hero__pane">
               <div class="image__hero__scale image__fill lazy-image lazy-image--backfill">
                 <img src="${esc(image)}" alt="${esc(settings.shopName)}" loading="eager" fetchpriority="high" style="object-position: center;">

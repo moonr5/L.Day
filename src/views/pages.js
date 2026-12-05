@@ -16,13 +16,22 @@ function categoryTiles(settings, products) {
   });
 }
 
+/** The nth available "second" product photo (usually a detail or styled shot), falling back to any photo. */
+function editorialImage(products, n = 0) {
+  const visible = listProducts(products);
+  const details = visible.map((p) => (p.images || [])[1]).filter(Boolean);
+  const any = visible.map((p) => (p.images || [])[0]).filter(Boolean);
+  const pool = details.length ? details : any;
+  return pool.length ? pool[n % pool.length] : "";
+}
+
 function home(store) {
   const { settings, money, products } = context(store);
   let featured = listProducts(products, { featured: true, limit: 12 });
   if (featured.length < 4) featured = listProducts(products, { limit: 12 });
   const newest = listProducts(products, { limit: 12 }).filter((p) => !featured.includes(p) && !isSold(p));
   const heroImage = settings.heroImage || "";
-  const storyImage = (featured.find((p) => p.images && p.images[1]) || {}).images?.[1] || "";
+  const storyImage = (featured.find((p) => p.images && p.images[1]) || {}).images?.[1] || editorialImage(products);
   const about = String(settings.aboutText || "").split(/\n\s*\n/)[0] || settings.tagline;
 
   const main = [
@@ -356,8 +365,14 @@ function cart(store) {
 }
 
 function about(store) {
-  const { settings } = context(store);
+  const { settings, products } = context(store);
   const main = [
+    S.brick({
+      image: editorialImage(products, 3),
+      heading: "CHOSEN WITH CARE",
+      text: `<p>${esc(settings.tagline)}</p>`,
+      scheme: "color-scheme-2",
+    }),
     S.pageContent("Our story", `
       ${paragraphs(settings.aboutText) || `<p>${esc(settings.tagline)}</p>`}
       <h2>How we choose</h2>
@@ -377,7 +392,7 @@ function about(store) {
 }
 
 function contact(store) {
-  const { settings } = context(store);
+  const { settings, products } = context(store);
   const cards = [];
   const wa = whatsappLink(settings);
   if (wa) {
@@ -392,7 +407,12 @@ function contact(store) {
 
   const main = [
     S.pageContent("Contact us", "<p>Questions about a piece, sizing or shipping? Message us – we reply personally.</p>"),
-    S.textPromo("We're here to help you find the right piece. Reach out on the channel you prefer."),
+    S.brick({
+      image: editorialImage(products, 0),
+      heading: "WE'RE HERE TO HELP",
+      text: "<p>Ask for extra photos, measurements or a second opinion on sizing. Reach out on the channel you prefer.</p>",
+      scheme: "color-scheme-2",
+    }),
     cards.length ? S.columns(cards, { scheme: "color-scheme-2" }) : "",
     S.accordion("FAQ", [
       ["How do I order?", "<p>Add pieces to your bag and tap “Order via WhatsApp”. Your order opens as a ready-to-send message, and we reply to confirm availability, shipping and payment.</p>"],
