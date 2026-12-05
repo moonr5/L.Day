@@ -9,8 +9,14 @@
     "email": "",
     "currency": "IDR",
     "locale": "id-ID",
-    "categories": ["Bags", "Clothing", "Shoes", "Accessories", "Jewellery"],
-    "heroImage": "",
+    "categories": [
+      "Bags",
+      "Clothing",
+      "Shoes",
+      "Accessories",
+      "Jewellery"
+    ],
+    "heroImage": "/uploads/9660890aa4bc1ea80db4e5c17f989e10.jpg",
     "aboutText": "L.DAY is a curated home for preloved luxury. Every piece is hand-selected, inspected and photographed by us, so you can shop timeless designer pieces with confidence while giving them a second life.\n\nWe believe beautiful things deserve to be worn again. Buying preloved keeps quality pieces in circulation, reduces waste and makes investment pieces more accessible."
   },
   "products": [
@@ -26,7 +32,10 @@
       "size": "Medium",
       "color": "Black",
       "description": "Sample product. Edit or delete it in the admin panel.\n\nQuilted leather shoulder bag with a chain strap and gold-tone hardware.",
-      "images": [],
+      "images": [
+        "/uploads/1dfe9bd0935a1983774be7180b5448ab.jpg",
+        "/uploads/0ae2bedfaf8d4aa85a6c4a1c2fd4cb06.jpg"
+      ],
       "status": "available",
       "stock": 1,
       "featured": true,
@@ -45,7 +54,10 @@
       "size": "90 × 90 cm",
       "color": "Ivory",
       "description": "Sample product. Edit or delete it in the admin panel.\n\nTwill silk scarf with hand-rolled edges.",
-      "images": [],
+      "images": [
+        "/uploads/cc62c965de5b922f96f8debc97543bda.jpg",
+        "/uploads/d24ef4e088e1452921b40e931c444999.jpg"
+      ],
       "status": "available",
       "stock": 1,
       "featured": true,
@@ -64,7 +76,10 @@
       "size": "EU 38",
       "color": "Camel",
       "description": "Sample product. Edit or delete it in the admin panel.\n\nSingle-breasted blazer in soft virgin wool.",
-      "images": [],
+      "images": [
+        "/uploads/1ef9602c2e9480f8de8c93871b5f9f0b.jpg",
+        "/uploads/34074b27c2f9a79e06f78e18f23f89da.jpg"
+      ],
       "status": "available",
       "stock": 1,
       "featured": true,
@@ -83,7 +98,10 @@
       "size": "EU 37",
       "color": "Black",
       "description": "Sample product. Edit or delete it in the admin panel.\n\nClassic pointed-toe pumps with an 85 mm heel.",
-      "images": [],
+      "images": [
+        "/uploads/1e9a5f336ac1001f4626dda9478e48ce.jpg",
+        "/uploads/0881bc2f5c2546d2504ca9f0c0504d1b.jpg"
+      ],
       "status": "available",
       "stock": 1,
       "featured": true,
@@ -102,7 +120,10 @@
       "size": "One size",
       "color": "Pearl",
       "description": "Sample product. Edit or delete it in the admin panel.\n\nFreshwater pearl drops on gold-plated hooks.",
-      "images": [],
+      "images": [
+        "/uploads/d4b2c3b5f25b5ae036a8d959cf12f9e7.jpg",
+        "/uploads/1e334ebdffe94e1e915aceeda303fd95.jpg"
+      ],
       "status": "sold",
       "stock": 0,
       "featured": false,
@@ -121,7 +142,10 @@
       "size": "Large",
       "color": "Brown",
       "description": "Sample product. Edit or delete it in the admin panel.\n\nRoomy coated-canvas tote with leather handles.",
-      "images": [],
+      "images": [
+        "/uploads/5f276548bc822e6d61558739e8add3c1.jpg",
+        "/uploads/3df78dea9168462011a152f815435752.jpg"
+      ],
       "status": "available",
       "stock": 1,
       "featured": false,

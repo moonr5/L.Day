@@ -6,9 +6,10 @@ const path = require("node:path");
  * atomic rename, so concurrent admin saves cannot interleave or truncate the file.
  */
 class Store {
-  constructor({ dataDir, seedFile }) {
+  constructor({ dataDir, seedFile, uploadDir }) {
     this.file = path.join(dataDir, "store.json");
     this.seedFile = seedFile;
+    this.uploadDir = uploadDir;
     this.queue = Promise.resolve();
     fs.mkdirSync(dataDir, { recursive: true });
     this.data = this.load();
@@ -19,8 +20,20 @@ class Store {
       return JSON.parse(fs.readFileSync(this.file, "utf8"));
     }
     const seed = JSON.parse(fs.readFileSync(this.seedFile, "utf8"));
+    this.copySeedUploads();
     fs.writeFileSync(this.file, JSON.stringify(seed, null, 2));
     return seed;
+  }
+
+  /** The seed's demo photos live next to it and are referenced as /uploads/<file>. */
+  copySeedUploads() {
+    const source = path.join(path.dirname(this.seedFile), "seed-uploads");
+    if (!this.uploadDir || !fs.existsSync(source)) return;
+    fs.mkdirSync(this.uploadDir, { recursive: true });
+    for (const name of fs.readdirSync(source)) {
+      const target = path.join(this.uploadDir, name);
+      if (!fs.existsSync(target)) fs.copyFileSync(path.join(source, name), target);
+    }
   }
 
   get settings() {
