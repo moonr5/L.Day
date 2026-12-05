@@ -1,0 +1,359 @@
+/* L.DAY additions on top of the Broadcast theme: pieces the Shopify theme did not need. */
+
+.lday-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--lday-ink, #0b0b0b);
+  color: var(--lday-ivory, #f8f5ef);
+}
+
+.lday-placeholder span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--FONT-STACK-HEADING);
+  font-size: clamp(1rem, 2.2vw, 1.6rem);
+  letter-spacing: 0.3em;
+  white-space: nowrap;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.lday-announcement {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 2.5em;
+  padding: 10px 0;
+}
+
+.lday-announcement .announcement__message {
+  width: auto;
+}
+
+.product-item__brand,
+.product__brand {
+  margin: 0 0 4px;
+  color: var(--COLOR-TEXT-LIGHT);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.lday-is-sold .product-item__bg img,
+.cart__item.lday-is-sold img {
+  filter: grayscale(0.6);
+  opacity: 0.6;
+}
+
+.lday-sold-price {
+  margin-left: 6px;
+}
+
+/* Plain hero shown until a hero image is set in the admin. */
+.lday-hero--plain .slideshow__slide {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: min(78vh, 720px);
+  padding: 80px var(--outer, 24px) 60px;
+  background: var(--lday-ink, #0b0b0b);
+}
+
+.lday-hero__mark img {
+  display: block;
+  width: min(520px, 72vw);
+  height: auto;
+  margin: 0 auto;
+}
+
+.lday-hero--plain .hero__content__wrapper {
+  position: static;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding-top: 24px;
+}
+
+.lday-hero--plain .hero__title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.lday-hero--plain .hero__description {
+  margin-bottom: 28px;
+  color: #b3ada3;
+  font-size: 0.8rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+/* Shop page heading, category filters and sort. */
+.lday-collection-head .breadcrumbs,
+.form__width .breadcrumbs {
+  margin-bottom: 12px;
+  color: var(--COLOR-TEXT-LIGHT);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.breadcrumbs a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.lday-collection-head .grid__heading-text {
+  width: 100%;
+  text-align: center;
+}
+
+.lday-count {
+  margin: 6px 0 0;
+  color: var(--COLOR-TEXT-LIGHT);
+}
+
+.lday-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 8px 0 32px;
+}
+
+.lday-filters__categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lday-filters__sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lday-filters__sort label {
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.lday-filters__sort select {
+  min-width: 190px;
+  padding: 10px 36px 10px 12px;
+  border: 1px solid var(--COLOR-BORDER);
+  background: var(--COLOR-BG) url("/theme/icons/icon-select.svg") no-repeat right 10px center / 14px;
+  color: var(--COLOR-TEXT);
+  font: inherit;
+  appearance: none;
+}
+
+.lday-empty {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.lday-empty .btn {
+  margin-top: 16px;
+}
+
+/* Icons in text columns use inline SVGs instead of uploaded images. */
+.lday-column-icon .icon {
+  width: var(--icon-size, 30px);
+  height: var(--icon-size, 30px);
+  margin: 0 auto 12px;
+}
+
+.lday-column-icon .icon path,
+.lday-column-icon .icon circle {
+  stroke: currentColor;
+}
+
+.lday-column-button {
+  margin-top: 16px;
+}
+
+/* Product page. */
+.template-product .product__images {
+  min-width: 55%;
+  width: 100%;
+}
+
+.product__submit__buttons {
+  display: grid;
+  gap: 10px;
+}
+
+.product__submit__item .btn {
+  width: 100%;
+}
+
+.variant__countdown--low .variant__countdown-text,
+.variant__countdown--out .variant__countdown-text {
+  letter-spacing: 0.08em;
+}
+
+.variant__countdown--out {
+  color: #9b2c2c;
+}
+
+.product-tabs .tab-link {
+  cursor: pointer;
+}
+
+.ship-heading .icon {
+  width: 22px;
+  height: 22px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+/* Bag page. */
+.cart__item__price {
+  margin-left: auto;
+  padding-left: 12px;
+  white-space: nowrap;
+}
+
+.cart__item__content {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cart__item__image .lazy-image,
+.cart__item__image figure {
+  height: 100%;
+  padding-top: 0;
+}
+
+.cart__widget__content__inner label {
+  display: block;
+  margin: 12px 0 6px;
+  letter-spacing: 0.08em;
+}
+
+.cart__field {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--COLOR-BORDER);
+  background: var(--COLOR-BG);
+  color: var(--COLOR-TEXT);
+  font: inherit;
+}
+
+.cart__note {
+  display: block;
+  margin-top: 12px;
+}
+
+.cart__loading {
+  padding: 40px 0;
+  text-align: center;
+}
+
+.lday-qty {
+  display: inline-flex;
+  align-items: center;
+  margin: 8px 0;
+  border: 1px solid var(--COLOR-BORDER);
+}
+
+.lday-qty button {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.lday-qty button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.lday-qty span {
+  min-width: 28px;
+  text-align: center;
+}
+
+.lday-link-btn {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.lday-notice {
+  margin: 6px 0;
+  color: #9b2c2c;
+}
+
+/* Footer copyright row. */
+.cart__item .lday-placeholder span {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+}
+
+@media only screen and (min-width: 990px) {
+  .footer__blocks {
+    flex-wrap: nowrap;
+  }
+
+  .footer__block {
+    flex-shrink: 1;
+    min-width: 0;
+  }
+
+  .footer__block--menu {
+    flex-shrink: 0;
+    min-width: max-content;
+  }
+}
+
+.lday-footer-bottom {
+  padding: 18px 0 28px;
+  border-top: 1px solid var(--COLOR-BORDER);
+  background: var(--COLOR-BG);
+  color: var(--COLOR-TEXT-LIGHT);
+}
+
+.lday-footer-bottom .wrapper--full-padded {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.lday-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 1000;
+  max-width: calc(100vw - 32px);
+  padding: 14px 22px;
+  background: var(--lday-ink, #0b0b0b);
+  color: var(--lday-ivory, #f8f5ef);
+  letter-spacing: 0.06em;
+  opacity: 0;
+  transform: translate(-50%, 12px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+.lday-toast.is-visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}

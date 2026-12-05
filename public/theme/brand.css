@@ -1,0 +1,295 @@
+/* L.DAY brand layer: loaded after the theme styles and overrides its color schemes and type. */
+
+:root {
+  --lday-ink: #0b0b0b;
+  --lday-ink-rgb: 11, 11, 11;
+  --lday-charcoal: #1c1b19;
+  --lday-ivory: #f8f5ef;
+  --lday-ivory-rgb: 248, 245, 239;
+  --lday-parchment: #efe9df;
+  --lday-linen: #e6dfd2;
+  --lday-stone: #8a8379;
+  --lday-hairline: #d9d2c5;
+
+  --FONT-STACK-BODY: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --FONT-WEIGHT-BODY: 300;
+  --FONT-WEIGHT-BODY-BOLD: 500;
+  --LETTER-SPACING-BODY: 0.02em;
+
+  --FONT-STACK-HEADING: "Cormorant Garamond", "Didot", "Bodoni 72", serif;
+  --FONT-WEIGHT-HEADING: 500;
+  --LETTER-SPACING-HEADING: 0.06em;
+
+  --FONT-STACK-SUBHEADING: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --FONT-WEIGHT-SUBHEADING: 400;
+  --LETTER-SPACING-SUBHEADING: 0.22em;
+
+  --FONT-STACK-NAV: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --FONT-WEIGHT-NAV: 400;
+  --LETTER-SPACING-NAV: 0.2em;
+
+  --BTN-FONT-STACK: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --BTN-FONT-WEIGHT: 400;
+  --BTN-LETTER-SPACING: 0.24em;
+
+  --COLOR-HEADER-LINK: var(--lday-ivory);
+  --COLOR-HEADER-LINK-HOVER: var(--lday-ivory);
+  --COLOR-MENU-BG: var(--lday-ink);
+  --COLOR-SUBMENU-BG: var(--lday-ivory);
+  --COLOR-SUBMENU-LINK: var(--lday-ink);
+  --COLOR-SUBMENU-LINK-HOVER: rgba(var(--lday-ink-rgb), 0.6);
+  --COLOR-SUBMENU-TEXT-LIGHT: var(--lday-stone);
+}
+
+/* Light schemes: ivory paper, ink type, ink buttons. */
+:root,
+.color-scheme-1, .color-scheme-2, .color-scheme-4, .color-scheme-5,
+.color-scheme-6, .color-scheme-7, .color-scheme-8, .color-scheme-9,
+.color-scheme-5ef36cc4-9b0e-4f0c-a319-bbe7df4c057d {
+  --COLOR-BG-GRADIENT: var(--lday-ivory);
+  --COLOR-BG: var(--lday-ivory);
+  --COLOR-BG-RGB: var(--lday-ivory-rgb);
+  --COLOR-BG-ACCENT: var(--lday-parchment);
+  --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+  --COLOR-BG-BRIGHTER: var(--lday-parchment);
+  --COLOR-BG-ALPHA-25: rgba(var(--lday-ivory-rgb), 0.25);
+  --COLOR-BG-TRANSPARENT: rgba(var(--lday-ivory-rgb), 0);
+
+  --COLOR-LINK: var(--lday-ink);
+  --COLOR-LINK-A50: rgba(var(--lday-ink-rgb), 0.5);
+  --COLOR-LINK-A70: rgba(var(--lday-ink-rgb), 0.7);
+  --COLOR-LINK-HOVER: rgba(var(--lday-ink-rgb), 0.6);
+  --COLOR-LINK-OPPOSITE: var(--lday-ivory);
+
+  --COLOR-TEXT: var(--lday-ink);
+  --COLOR-TEXT-HOVER: rgba(var(--lday-ink-rgb), 0.6);
+  --COLOR-TEXT-LIGHT: var(--lday-stone);
+  --COLOR-TEXT-DARK: #000000;
+  --COLOR-TEXT-A5: rgba(var(--lday-ink-rgb), 0.05);
+  --COLOR-TEXT-A35: rgba(var(--lday-ink-rgb), 0.35);
+  --COLOR-TEXT-A50: rgba(var(--lday-ink-rgb), 0.5);
+  --COLOR-TEXT-A80: rgba(var(--lday-ink-rgb), 0.8);
+
+  --COLOR-BORDER: var(--lday-hairline);
+  --COLOR-BORDER-LIGHT: #e8e2d7;
+  --COLOR-BORDER-DARK: var(--lday-stone);
+  --COLOR-BORDER-HAIRLINE: #ece6db;
+  --COLOR-FOOTER-BG-HAIRLINE: #ece6db;
+
+  --COLOR-ACCENT: var(--lday-ink);
+  --COLOR-ACCENT-HOVER: var(--lday-charcoal);
+  --COLOR-ACCENT-FADE: rgba(var(--lday-ink-rgb), 0.05);
+  --COLOR-ACCENT-LIGHT: var(--lday-stone);
+
+  --BTN-PRIMARY-BG: var(--lday-ink);
+  --BTN-PRIMARY-TEXT: var(--lday-ivory);
+  --BTN-PRIMARY-BORDER: var(--lday-ink);
+  --BTN-PRIMARY-BORDER-A70: rgba(var(--lday-ink-rgb), 0.7);
+  --BTN-PRIMARY-BG-BRIGHTER: var(--lday-charcoal);
+
+  --BTN-SECONDARY-BG: var(--lday-ink);
+  --BTN-SECONDARY-TEXT: var(--lday-ivory);
+  --BTN-SECONDARY-BORDER: var(--lday-ink);
+  --BTN-SECONDARY-BORDER-A70: rgba(var(--lday-ink-rgb), 0.7);
+  --BTN-SECONDARY-BG-BRIGHTER: var(--lday-charcoal);
+}
+
+.color-scheme-2, .color-scheme-7 {
+  --COLOR-BG-GRADIENT: var(--lday-parchment);
+  --COLOR-BG: var(--lday-parchment);
+  --COLOR-BG-RGB: 239, 233, 223;
+  --COLOR-BG-TRANSPARENT: rgba(239, 233, 223, 0);
+}
+
+.color-scheme-4, .color-scheme-5, .color-scheme-8 {
+  --COLOR-BG-GRADIENT: var(--lday-linen);
+  --COLOR-BG: var(--lday-linen);
+  --COLOR-BG-RGB: 230, 223, 210;
+  --COLOR-BG-TRANSPARENT: rgba(230, 223, 210, 0);
+}
+
+/* Dark schemes: the logo's black with ivory type. */
+.color-scheme-3, .color-scheme-11 {
+  --COLOR-BG-GRADIENT: var(--lday-ink);
+  --COLOR-BG: var(--lday-ink);
+  --COLOR-BG-RGB: var(--lday-ink-rgb);
+  --COLOR-BG-ACCENT: var(--lday-charcoal);
+  --COLOR-BG-ACCENT-LIGHTEN: #262522;
+  --COLOR-BG-BRIGHTER: var(--lday-charcoal);
+  --COLOR-BG-ALPHA-25: rgba(var(--lday-ink-rgb), 0.25);
+  --COLOR-BG-TRANSPARENT: rgba(var(--lday-ink-rgb), 0);
+
+  --COLOR-LINK: var(--lday-ivory);
+  --COLOR-LINK-A50: rgba(var(--lday-ivory-rgb), 0.5);
+  --COLOR-LINK-A70: rgba(var(--lday-ivory-rgb), 0.7);
+  --COLOR-LINK-HOVER: rgba(var(--lday-ivory-rgb), 0.65);
+  --COLOR-LINK-OPPOSITE: var(--lday-ink);
+
+  --COLOR-TEXT: var(--lday-ivory);
+  --COLOR-TEXT-HOVER: rgba(var(--lday-ivory-rgb), 0.65);
+  --COLOR-TEXT-LIGHT: #b3ada3;
+  --COLOR-TEXT-DARK: #ffffff;
+  --COLOR-TEXT-A5: rgba(var(--lday-ivory-rgb), 0.05);
+  --COLOR-TEXT-A35: rgba(var(--lday-ivory-rgb), 0.35);
+  --COLOR-TEXT-A50: rgba(var(--lday-ivory-rgb), 0.5);
+  --COLOR-TEXT-A80: rgba(var(--lday-ivory-rgb), 0.8);
+
+  --COLOR-BORDER: #34322e;
+  --COLOR-BORDER-LIGHT: #24231f;
+  --COLOR-BORDER-DARK: #5a5650;
+  --COLOR-BORDER-HAIRLINE: #1a1917;
+  --COLOR-FOOTER-BG-HAIRLINE: #1a1917;
+
+  --COLOR-ACCENT: var(--lday-ivory);
+  --COLOR-ACCENT-HOVER: #ffffff;
+  --COLOR-ACCENT-FADE: rgba(var(--lday-ivory-rgb), 0.06);
+  --COLOR-ACCENT-LIGHT: #b3ada3;
+
+  --BTN-PRIMARY-BG: var(--lday-ivory);
+  --BTN-PRIMARY-TEXT: var(--lday-ink);
+  --BTN-PRIMARY-BORDER: var(--lday-ivory);
+  --BTN-PRIMARY-BORDER-A70: rgba(var(--lday-ivory-rgb), 0.7);
+  --BTN-PRIMARY-BG-BRIGHTER: #ffffff;
+
+  --BTN-SECONDARY-BG: transparent;
+  --BTN-SECONDARY-TEXT: var(--lday-ivory);
+  --BTN-SECONDARY-BORDER: var(--lday-ivory);
+  --BTN-SECONDARY-BORDER-A70: rgba(var(--lday-ivory-rgb), 0.7);
+  --BTN-SECONDARY-BG-BRIGHTER: var(--lday-charcoal);
+}
+
+/* Header: black bar like the logo artwork. */
+.theme__header,
+.header__wrapper .theme__header,
+.header__mobile {
+  background-color: var(--lday-ink);
+  color: var(--lday-ivory);
+}
+
+.theme__header .navlink--toplevel,
+.theme__header .header__desktop__button .navlink,
+.theme__header .header__mobile__button .navlink {
+  color: var(--lday-ivory);
+}
+
+.theme__header svg path,
+.theme__header svg circle,
+.theme__header .swym-header-launcher {
+  stroke: currentColor;
+  color: var(--lday-ivory);
+}
+
+.theme__header .header__dropdown,
+.theme__header .header__dropdown__wrapper {
+  background-color: var(--lday-ivory);
+  color: var(--lday-ink);
+}
+
+.theme__header .header__dropdown svg path {
+  stroke: currentColor;
+}
+
+/* Typography refinements. */
+.hero__title,
+.heading-large,
+.heading-medium,
+.heading-x-large,
+h1, h2, h3 {
+  font-family: var(--FONT-STACK-HEADING);
+  font-weight: var(--FONT-WEIGHT-HEADING);
+  letter-spacing: var(--LETTER-SPACING-HEADING);
+}
+
+.btn,
+.navlink,
+.announcement__text {
+  letter-spacing: var(--BTN-LETTER-SPACING);
+}
+
+html body .announcement__text,
+html body .announcement__text p {
+  font-family: var(--FONT-STACK-BODY) !important;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+/* The theme's custom.css pins these to the previous brand fonts. */
+.theme__header .navtext {
+  font-family: var(--FONT-STACK-NAV) !important;
+  font-weight: var(--FONT-WEIGHT-NAV);
+  font-size: 0.75rem;
+  letter-spacing: var(--LETTER-SPACING-NAV);
+}
+
+html body .product-item__title,
+html body .product-information .product-item__title,
+html body .collection-item__info span {
+  font-family: var(--FONT-STACK-HEADING) !important;
+  font-weight: 500;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+}
+
+html body .new-price,
+html body .old-price,
+html body .sold-out,
+html body .hero__description {
+  font-family: var(--FONT-STACK-BODY) !important;
+  letter-spacing: 0.08em;
+}
+
+html body .site-footer-wrapper .footer__block__title,
+html body .footer__block__title.heading-medium {
+  font-family: var(--FONT-STACK-HEADING) !important;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+
+/* Keep the large footer logo crisp instead of stretching it edge to edge. */
+.anchor-logo__link {
+  display: block;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+/* Instagram call to action that replaces the third-party feed. */
+.lday-follow {
+  padding: 72px 24px 80px;
+  text-align: center;
+  background: var(--lday-ink);
+  color: var(--lday-ivory);
+}
+
+.lday-follow__logo {
+  display: block;
+  width: min(320px, 70vw);
+  height: auto;
+  margin: 0 auto 28px;
+}
+
+.lday-follow__handle {
+  margin: 0 0 28px;
+  font-family: var(--FONT-STACK-SUBHEADING);
+  font-size: 0.8rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #b3ada3;
+}
+
+.lday-follow__btn {
+  display: inline-block;
+  padding: 16px 40px;
+  border: 1px solid var(--lday-ivory);
+  color: var(--lday-ivory);
+  font-family: var(--BTN-FONT-STACK);
+  font-size: 0.75rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.lday-follow__btn:hover {
+  background: var(--lday-ivory);
+  color: var(--lday-ink);
+}

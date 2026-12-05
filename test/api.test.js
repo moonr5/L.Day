@@ -72,16 +72,18 @@ test("public settings and products come from the seed", async () => {
 });
 
 test("every storefront page is served with security headers", async () => {
-  for (const url of ["/", "/shop", "/product/anything", "/cart", "/about", "/contact", "/shipping-returns", "/privacy", "/admin"]) {
+  for (const url of ["/", "/shop", "/product/sample-silk-scarf", "/cart", "/about", "/contact", "/shipping-returns", "/privacy", "/admin"]) {
     const res = await call("GET", url);
     assert.equal(res.status, 200, url);
     assert.match(res.data, /<!doctype html>/i, url);
     assert.match(res.headers.get("content-security-policy"), /script-src 'self'/);
     assert.equal(res.headers.get("x-frame-options"), "DENY");
   }
-  const missing = await call("GET", "/no-such-page");
-  assert.equal(missing.status, 404);
-  assert.match(missing.data, /could not be found/);
+  for (const url of ["/no-such-page", "/product/no-such-piece"]) {
+    const missing = await call("GET", url);
+    assert.equal(missing.status, 404, url);
+    assert.match(missing.data, /Page not found/, url);
+  }
   const api404 = await call("GET", "/api/nothing");
   assert.equal(api404.status, 404);
   assert.equal(api404.data.error, "Not found");
@@ -160,6 +162,18 @@ test("product create, update, status change and delete", async () => {
   assert.equal(pub.status, 200);
   assert.equal(pub.data.updatedAt, undefined, "internal fields are not public");
 
+  const page = await call("GET", "/product/test-silk-scarf");
+  assert.equal(page.status, 200);
+  assert.match(page.data, /class="product__title[^"]*"><span>Test Silk Scarf<\/span>/);
+  assert.match(page.data, new RegExp(`data-add-to-bag="${product.id}"`));
+  assert.ok(page.data.includes(imageUrl), "product page shows the uploaded image");
+
+  const home = await call("GET", "/");
+  assert.match(home.data, /<grid-item class="grid-item product-item[^"]*"[^>]*>[\s\S]*?href="\/product\/test-silk-scarf"/);
+
+  const shop = await call("GET", `/shop?category=${encodeURIComponent(settings.categories[0])}`);
+  assert.ok(shop.data.includes('href="/product/test-silk-scarf"'), "shop lists the new product in its category");
+
   const featured = await call("GET", "/api/products?featured=true");
   assert.ok(featured.data.some((p) => p.id === product.id));
 
@@ -173,6 +187,7 @@ test("product create, update, status change and delete", async () => {
   assert.equal(updated.status, 200);
   assert.equal(updated.data.status, "draft");
   assert.equal((await call("GET", "/api/products/test-silk-scarf")).status, 404, "drafts are hidden");
+  assert.equal((await call("GET", "/product/test-silk-scarf")).status, 404, "draft product pages are hidden");
 
   await new Promise((r) => setTimeout(r, 50));
   assert.equal((await fetch(base + imageUrl)).status, 404, "unused uploads are deleted");
@@ -207,6 +222,13 @@ test("settings are validated and saved", async () => {
   assert.equal(ok.status, 200);
   assert.equal(ok.data.whatsappNumber, "6281234567890");
   assert.equal((await call("GET", "/api/settings")).data.whatsappNumber, "6281234567890");
+});
+
+test("shop search text is escaped in the page", async () => {
+  const res = await call("GET", `/shop?q=${encodeURIComponent('<script>alert(1)</script>')}`);
+  assert.equal(res.status, 200);
+  assert.ok(!res.data.includes("<script>alert(1)</script>"));
+  assert.ok(res.data.includes("&lt;script&gt;alert(1)&lt;/script&gt;"));
 });
 
 test("logout ends the session", async () => {

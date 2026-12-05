@@ -4,24 +4,25 @@ const { Store } = require("./store");
 const { createAuth } = require("./auth");
 const { publicRoutes } = require("./routes/public");
 const { adminRoutes } = require("./routes/admin");
+const views = require("./views/pages");
 
 const PAGES = {
-  "/": "index.html",
-  "/shop": "shop.html",
-  "/product/:slug": "product.html",
-  "/cart": "cart.html",
-  "/about": "about.html",
-  "/contact": "contact.html",
-  "/shipping-returns": "shipping-returns.html",
-  "/privacy": "privacy.html",
-  "/admin": "admin/index.html",
+  "/": (store) => views.home(store),
+  "/shop": (store, req) => views.shop(store, req.query),
+  "/product/:slug": (store, req) => views.product(store, req.params.slug),
+  "/cart": (store) => views.cart(store),
+  "/about": (store) => views.about(store),
+  "/contact": (store) => views.contact(store),
+  "/shipping-returns": (store) => views.shipping(store),
+  "/privacy": (store) => views.privacy(store),
 };
 
+// The storefront theme relies on inline style attributes, so styles allow 'unsafe-inline'; scripts stay 'self' only.
 const CSP = [
   "default-src 'self'",
   "img-src 'self' data:",
-  "style-src 'self' https://fonts.googleapis.com",
-  "font-src 'self' https://fonts.gstatic.com",
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+  "font-src 'self' data: https://fonts.gstatic.com",
   "script-src 'self'",
   "connect-src 'self'",
   "form-action 'self'",
@@ -53,14 +54,20 @@ function createApp(config) {
   app.use("/uploads", express.static(config.uploadDir, { maxAge: "30d", immutable: true, index: false }));
   app.use(express.static(config.publicDir, { index: false, redirect: false }));
 
-  for (const [route, file] of Object.entries(PAGES)) {
+  app.get("/admin", (req, res) => {
+    res.setHeader("Cache-Control", "no-store");
+    res.sendFile(path.join(config.publicDir, "admin", "index.html"));
+  });
+
+  for (const [route, render] of Object.entries(PAGES)) {
     app.get(route, (req, res) => {
-      if (route.startsWith("/admin")) res.setHeader("Cache-Control", "no-store");
-      res.sendFile(path.join(config.publicDir, file));
+      const html = render(store, req);
+      if (html === null) return res.status(404).type("html").send(views.notFound(store));
+      res.type("html").send(html);
     });
   }
 
-  app.use((req, res) => res.status(404).sendFile(path.join(config.publicDir, "404.html")));
+  app.use((req, res) => res.status(404).type("html").send(views.notFound(store)));
 
   app.use((err, req, res, next) => {
     console.error(err);

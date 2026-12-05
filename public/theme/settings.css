@@ -1,0 +1,1396 @@
+/* Theme settings and colour schemes from the Broadcast theme head. */
+
+  /* Theme-picker fonts (Fraunces/Montserrat/Figtree) removed — theme uses self-hosted Clash Display + Manrope only, defined via @font-face in custom.css */
+
+  
+
+  
+    :root,
+    .color-scheme-1 {--COLOR-BG-GRADIENT: #fcfbf9;
+      --COLOR-BG: #fcfbf9;
+      --COLOR-BG-RGB: 252, 251, 249;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #212121;
+      --COLOR-TEXT-HOVER: rgba(33, 33, 33, 0.7);
+      --COLOR-TEXT-LIGHT: #636262;
+      --COLOR-TEXT-DARK: #000000;
+      --COLOR-TEXT-A5:  rgba(33, 33, 33, 0.05);
+      --COLOR-TEXT-A35: rgba(33, 33, 33, 0.35);
+      --COLOR-TEXT-A50: rgba(33, 33, 33, 0.5);
+      --COLOR-TEXT-A80: rgba(33, 33, 33, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: #e2dfd9;
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: #f7f4ef;
+
+      --overlay-bg: #0000004d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #018b53;
+      --COLOR-ACCENT-HOVER: #004026;
+      --COLOR-ACCENT-FADE: rgba(1, 139, 83, 0.05);
+      --COLOR-ACCENT-LIGHT: #26ffa7;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #01603a;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #018b53;
+      --BTN-PRIMARY-BORDER-A70: rgba(1, 139, 83, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #017949;
+      
+
+      --BTN-SECONDARY-BG: #212121;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #212121;
+      --BTN-SECONDARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      
+--COLOR-BG-BRIGHTER: #f4f0e8;
+
+      --COLOR-BG-ALPHA-25: rgba(252, 251, 249, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(252, 251, 249, 0);--COLOR-FOOTER-BG-HAIRLINE: #f7f4ef;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-2 {--COLOR-BG-GRADIENT: #f6f3f0;
+      --COLOR-BG: #f6f3f0;
+      --COLOR-BG-RGB: 246, 243, 240;
+
+      --COLOR-BG-ACCENT: #f6f3f0;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #212121;
+      --COLOR-TEXT-HOVER: rgba(33, 33, 33, 0.7);
+      --COLOR-TEXT-LIGHT: #61605f;
+      --COLOR-TEXT-DARK: #000000;
+      --COLOR-TEXT-A5:  rgba(33, 33, 33, 0.05);
+      --COLOR-TEXT-A35: rgba(33, 33, 33, 0.35);
+      --COLOR-TEXT-A50: rgba(33, 33, 33, 0.5);
+      --COLOR-TEXT-A80: rgba(33, 33, 33, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 208, 206);
+      --COLOR-BORDER-LIGHT: #e0dedc;
+      --COLOR-BORDER-DARK: #a09e99;
+      --COLOR-BORDER-HAIRLINE: #f0ebe6;
+
+      --overlay-bg: #644d3e4d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #212121;
+      --BTN-PRIMARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ffffff;
+      --BTN-SECONDARY-TEXT: #000000;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #f2f2f2;
+      
+
+      
+--COLOR-BG-BRIGHTER: #ece6e0;
+
+      --COLOR-BG-ALPHA-25: rgba(246, 243, 240, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(246, 243, 240, 0);--COLOR-FOOTER-BG-HAIRLINE: #f0ebe6;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-3 {--COLOR-BG-GRADIENT: #01603a;
+      --COLOR-BG: #01603a;
+      --COLOR-BG-RGB: 1, 96, 58;
+
+      --COLOR-BG-ACCENT: #ffffff;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #ffffff;
+      --COLOR-LINK-A50: rgba(255, 255, 255, 0.5);
+      --COLOR-LINK-A70: rgba(255, 255, 255, 0.7);
+      --COLOR-LINK-HOVER: rgba(255, 255, 255, 0.7);
+      --COLOR-LINK-OPPOSITE: #000000;
+
+      --COLOR-TEXT: #ffffff;
+      --COLOR-TEXT-HOVER: rgba(255, 255, 255, 0.7);
+      --COLOR-TEXT-LIGHT: #b3cfc4;
+      --COLOR-TEXT-DARK: #d9d9d9;
+      --COLOR-TEXT-A5:  rgba(255, 255, 255, 0.05);
+      --COLOR-TEXT-A35: rgba(255, 255, 255, 0.35);
+      --COLOR-TEXT-A50: rgba(255, 255, 255, 0.5);
+      --COLOR-TEXT-A80: rgba(255, 255, 255, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: #7ea18d;
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: #015131;
+
+      --overlay-bg: #0000004d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #212121;
+      --BTN-PRIMARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #017949;
+
+      --COLOR-BG-ALPHA-25: rgba(1, 96, 58, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(1, 96, 58, 0);--COLOR-FOOTER-BG-HAIRLINE: #016f43;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-4 {--COLOR-BG-GRADIENT: #b0a38b;
+      --COLOR-BG: #b0a38b;
+      --COLOR-BG-RGB: 176, 163, 139;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #212121;
+      --COLOR-TEXT-HOVER: rgba(33, 33, 33, 0.7);
+      --COLOR-TEXT-LIGHT: #4c4841;
+      --COLOR-TEXT-DARK: #000000;
+      --COLOR-TEXT-A5:  rgba(33, 33, 33, 0.05);
+      --COLOR-TEXT-A35: rgba(33, 33, 33, 0.35);
+      --COLOR-TEXT-A50: rgba(33, 33, 33, 0.5);
+      --COLOR-TEXT-A80: rgba(33, 33, 33, 0.8);
+
+
+      --COLOR-BORDER: rgb(243, 243, 243);
+      --COLOR-BORDER-LIGHT: #d8d3c9;
+      --COLOR-BORDER-DARK: #c0c0c0;
+      --COLOR-BORDER-HAIRLINE: #aa9c82;
+
+      --overlay-bg: #0000004d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #ffffff;
+      --BTN-PRIMARY-BORDER-A70: rgba(255, 255, 255, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #a6977c;
+
+      --COLOR-BG-ALPHA-25: rgba(176, 163, 139, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(176, 163, 139, 0);--COLOR-FOOTER-BG-HAIRLINE: #aa9c82;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-5 {--COLOR-BG-GRADIENT: #d1cdc4;
+      --COLOR-BG: #d1cdc4;
+      --COLOR-BG-RGB: 209, 205, 196;
+
+      --COLOR-BG-ACCENT: #d1cdc4;
+      --COLOR-BG-ACCENT-LIGHTEN: #f3f1ef;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #212121;
+      --COLOR-TEXT-HOVER: rgba(33, 33, 33, 0.7);
+      --COLOR-TEXT-LIGHT: #565552;
+      --COLOR-TEXT-DARK: #000000;
+      --COLOR-TEXT-A5:  rgba(33, 33, 33, 0.05);
+      --COLOR-TEXT-A35: rgba(33, 33, 33, 0.35);
+      --COLOR-TEXT-A50: rgba(33, 33, 33, 0.5);
+      --COLOR-TEXT-A80: rgba(33, 33, 33, 0.8);
+
+
+      --COLOR-BORDER: rgb(243, 243, 243);
+      --COLOR-BORDER-LIGHT: #e5e4e0;
+      --COLOR-BORDER-DARK: #c0c0c0;
+      --COLOR-BORDER-HAIRLINE: #cac6bb;
+
+      --overlay-bg: #0000004d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #212121;
+      --BTN-PRIMARY-BORDER: #212121;
+      --BTN-PRIMARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #c6c1b6;
+
+      --COLOR-BG-ALPHA-25: rgba(209, 205, 196, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(209, 205, 196, 0);--COLOR-FOOTER-BG-HAIRLINE: #cac6bb;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-6 {--COLOR-BG-GRADIENT: #fcfbf9;
+      --COLOR-BG: #fcfbf9;
+      --COLOR-BG-RGB: 252, 251, 249;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #212121;
+      --COLOR-TEXT-HOVER: rgba(33, 33, 33, 0.7);
+      --COLOR-TEXT-LIGHT: #636262;
+      --COLOR-TEXT-DARK: #000000;
+      --COLOR-TEXT-A5:  rgba(33, 33, 33, 0.05);
+      --COLOR-TEXT-A35: rgba(33, 33, 33, 0.35);
+      --COLOR-TEXT-A50: rgba(33, 33, 33, 0.5);
+      --COLOR-TEXT-A80: rgba(33, 33, 33, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 208, 206);
+      --COLOR-BORDER-LIGHT: #e2e1df;
+      --COLOR-BORDER-DARK: #a09e99;
+      --COLOR-BORDER-HAIRLINE: #f7f4ef;
+
+      --overlay-bg: #0000004d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #ffffff;
+      --BTN-PRIMARY-TEXT: #212121;
+      --BTN-PRIMARY-BORDER: #ffffff;
+      --BTN-PRIMARY-BORDER-A70: rgba(255, 255, 255, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #f2f2f2;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #f4f0e8;
+
+      --COLOR-BG-ALPHA-25: rgba(252, 251, 249, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(252, 251, 249, 0);--COLOR-FOOTER-BG-HAIRLINE: #f7f4ef;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-7 {--COLOR-BG-GRADIENT: #f5f2ec;
+      --COLOR-BG: #f5f2ec;
+      --COLOR-BG-RGB: 245, 242, 236;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #685a3f;
+      --COLOR-TEXT-HOVER: rgba(104, 90, 63, 0.7);
+      --COLOR-TEXT-LIGHT: #928873;
+      --COLOR-TEXT-DARK: #3d321e;
+      --COLOR-TEXT-A5:  rgba(104, 90, 63, 0.05);
+      --COLOR-TEXT-A35: rgba(104, 90, 63, 0.35);
+      --COLOR-TEXT-A50: rgba(104, 90, 63, 0.5);
+      --COLOR-TEXT-A80: rgba(104, 90, 63, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: #dfdcd4;
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: #f0ebe2;
+
+      --overlay-bg: #0000004d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #212121;
+      --BTN-PRIMARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #ece7db;
+
+      --COLOR-BG-ALPHA-25: rgba(245, 242, 236, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(245, 242, 236, 0);--COLOR-FOOTER-BG-HAIRLINE: #f0ebe2;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-8 {--COLOR-BG-GRADIENT: #eae6dd;
+      --COLOR-BG: #eae6dd;
+      --COLOR-BG-RGB: 234, 230, 221;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #212121;
+      --COLOR-TEXT-HOVER: rgba(33, 33, 33, 0.7);
+      --COLOR-TEXT-LIGHT: #5d5c59;
+      --COLOR-TEXT-DARK: #000000;
+      --COLOR-TEXT-A5:  rgba(33, 33, 33, 0.05);
+      --COLOR-TEXT-A35: rgba(33, 33, 33, 0.35);
+      --COLOR-TEXT-A50: rgba(33, 33, 33, 0.5);
+      --COLOR-TEXT-A80: rgba(33, 33, 33, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: #dbd7ce;
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: #e4dfd4;
+
+      --overlay-bg: #0000004d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #212121;
+      --BTN-PRIMARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #e0dacd;
+
+      --COLOR-BG-ALPHA-25: rgba(234, 230, 221, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(234, 230, 221, 0);--COLOR-FOOTER-BG-HAIRLINE: #e4dfd4;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-9 {--COLOR-BG-GRADIENT: #fcfbf9;
+      --COLOR-BG: #fcfbf9;
+      --COLOR-BG-RGB: 252, 251, 249;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #212121;
+      --COLOR-TEXT-HOVER: rgba(33, 33, 33, 0.7);
+      --COLOR-TEXT-LIGHT: #636262;
+      --COLOR-TEXT-DARK: #000000;
+      --COLOR-TEXT-A5:  rgba(33, 33, 33, 0.05);
+      --COLOR-TEXT-A35: rgba(33, 33, 33, 0.35);
+      --COLOR-TEXT-A50: rgba(33, 33, 33, 0.5);
+      --COLOR-TEXT-A80: rgba(33, 33, 33, 0.8);
+
+
+      --COLOR-BORDER: rgb(234, 234, 234);
+      --COLOR-BORDER-LIGHT: #f1f1f0;
+      --COLOR-BORDER-DARK: #b7b7b7;
+      --COLOR-BORDER-HAIRLINE: #f7f4ef;
+
+      --overlay-bg: #0000004d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #212121;
+      --BTN-PRIMARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #f5f2ec;
+      --BTN-SECONDARY-TEXT: #212121;
+      --BTN-SECONDARY-BORDER: #f5f2ec;
+      --BTN-SECONDARY-BORDER-A70: rgba(245, 242, 236, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #ece7db;
+      
+
+      
+--COLOR-BG-BRIGHTER: #f4f0e8;
+
+      --COLOR-BG-ALPHA-25: rgba(252, 251, 249, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(252, 251, 249, 0);--COLOR-FOOTER-BG-HAIRLINE: #f7f4ef;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-10 {--COLOR-BG-GRADIENT: rgba(0,0,0,0);
+      --COLOR-BG: rgba(0,0,0,0);
+      --COLOR-BG-RGB: 0, 0, 0;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #ffffff;
+      --COLOR-TEXT-HOVER: rgba(255, 255, 255, 0.7);
+      --COLOR-TEXT-LIGHT: rgba(179, 179, 179, 0.7);
+      --COLOR-TEXT-DARK: #d9d9d9;
+      --COLOR-TEXT-A5:  rgba(255, 255, 255, 0.05);
+      --COLOR-TEXT-A35: rgba(255, 255, 255, 0.35);
+      --COLOR-TEXT-A50: rgba(255, 255, 255, 0.5);
+      --COLOR-TEXT-A80: rgba(255, 255, 255, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: rgba(125, 123, 118, 0.6);
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: rgba(0, 0, 0, 0.0);
+
+      --overlay-bg: #0000004d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #ffffff;
+      --BTN-PRIMARY-BORDER-A70: rgba(255, 255, 255, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: rgba(26, 26, 26, 0.0);
+
+      --COLOR-BG-ALPHA-25: rgba(0, 0, 0, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(0, 0, 0, 0);--COLOR-FOOTER-BG-HAIRLINE: rgba(8, 8, 8, 0.0);
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-11 {--COLOR-BG-GRADIENT: #000000;
+      --COLOR-BG: #000000;
+      --COLOR-BG-RGB: 0, 0, 0;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #ffffff;
+      --COLOR-TEXT-HOVER: rgba(255, 255, 255, 0.7);
+      --COLOR-TEXT-LIGHT: #b3b3b3;
+      --COLOR-TEXT-DARK: #d9d9d9;
+      --COLOR-TEXT-A5:  rgba(255, 255, 255, 0.05);
+      --COLOR-TEXT-A35: rgba(255, 255, 255, 0.35);
+      --COLOR-TEXT-A50: rgba(255, 255, 255, 0.5);
+      --COLOR-TEXT-A80: rgba(255, 255, 255, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: #7d7b76;
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: #000000;
+
+      --overlay-bg: #0000004d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #ffffff;
+      --BTN-PRIMARY-BORDER-A70: rgba(255, 255, 255, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #1a1a1a;
+
+      --COLOR-BG-ALPHA-25: rgba(0, 0, 0, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(0, 0, 0, 0);--COLOR-FOOTER-BG-HAIRLINE: #080808;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-5ef36cc4-9b0e-4f0c-a319-bbe7df4c057d {--COLOR-BG-GRADIENT: #fcfbf9;
+      --COLOR-BG: #fcfbf9;
+      --COLOR-BG-RGB: 252, 251, 249;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #de1c1c;
+      --COLOR-TEXT-HOVER: rgba(222, 28, 28, 0.7);
+      --COLOR-TEXT-LIGHT: #e75f5e;
+      --COLOR-TEXT-DARK: #a30b0b;
+      --COLOR-TEXT-A5:  rgba(222, 28, 28, 0.05);
+      --COLOR-TEXT-A35: rgba(222, 28, 28, 0.35);
+      --COLOR-TEXT-A50: rgba(222, 28, 28, 0.5);
+      --COLOR-TEXT-A80: rgba(222, 28, 28, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: #e2dfd9;
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: #f7f4ef;
+
+      --overlay-bg: #0000004d;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #018b53;
+      --COLOR-ACCENT-HOVER: #004026;
+      --COLOR-ACCENT-FADE: rgba(1, 139, 83, 0.05);
+      --COLOR-ACCENT-LIGHT: #26ffa7;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #01603a;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #018b53;
+      --BTN-PRIMARY-BORDER-A70: rgba(1, 139, 83, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #017949;
+      
+
+      --BTN-SECONDARY-BG: #212121;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #212121;
+      --BTN-SECONDARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      
+--COLOR-BG-BRIGHTER: #f4f0e8;
+
+      --COLOR-BG-ALPHA-25: rgba(252, 251, 249, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(252, 251, 249, 0);--COLOR-FOOTER-BG-HAIRLINE: #f7f4ef;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+
+  body, .color-scheme-1, .color-scheme-2, .color-scheme-3, .color-scheme-4, .color-scheme-5, .color-scheme-6, .color-scheme-7, .color-scheme-8, .color-scheme-9, .color-scheme-10, .color-scheme-11, .color-scheme-5ef36cc4-9b0e-4f0c-a319-bbe7df4c057d {
+    color: var(--text);
+    background: var(--bg);
+  }
+
+  :root {
+    --scrollbar-width: 0px;
+
+    /* === Product grid badges ===*/
+    --COLOR-SALE-BG: #018b53;
+    --COLOR-SALE-TEXT: #ffffff;
+
+    --COLOR-BADGE-BG: #ffffff;
+    --COLOR-BADGE-TEXT: #212121;
+
+    --COLOR-SOLD-BG: #444444;
+    --COLOR-SOLD-TEXT: #ffffff;
+
+    --COLOR-NEW-BADGE-BG: #444444;
+    --COLOR-NEW-BADGE-TEXT: #ffffff;
+
+    --COLOR-PREORDER-BG: #444444;
+    --COLOR-PREORDER-TEXT: #ffffff;
+
+    /* === Quick Add ===*/
+    --COLOR-QUICK-ADD-BG: #018b53;
+    --COLOR-QUICK-ADD-BG-BRIGHTER: #017244;
+    --COLOR-QUICK-ADD-TEXT: #ffffff;
+
+    /* === Product sale color ===*/
+    --COLOR-SALE: #212121;
+
+    /* === Helper colors for form error states ===*/
+    --COLOR-ERROR: #721C24;
+    --COLOR-ERROR-BG: #F8D7DA;
+    --COLOR-ERROR-BORDER: #F5C6CB;
+
+    --COLOR-SUCCESS: #56AD6A;
+    --COLOR-SUCCESS-BG: rgba(86, 173, 106, 0.2);
+
+    
+      --RADIUS: 0px;
+      --RADIUS-SELECT: 0px;
+    
+
+    --COLOR-HEADER-LINK: #000000;
+    --COLOR-HEADER-LINK-HOVER: #000000;
+
+    --COLOR-MENU-BG: #fcfbf9;
+    --COLOR-SUBMENU-BG: #fcfbf9;
+    --COLOR-SUBMENU-LINK: #212121;
+    --COLOR-SUBMENU-LINK-HOVER: rgba(33, 33, 33, 0.7);
+    --COLOR-SUBMENU-TEXT-LIGHT: #636262;
+
+    
+      --COLOR-MENU-TRANSPARENT: #ffffff;
+      --COLOR-MENU-TRANSPARENT-HOVER: #ffffff;
+    
+
+    --TRANSPARENT: rgba(255, 255, 255, 0);
+
+    /* === Default overlay opacity ===*/
+    --underlay-opacity: 1;
+    --underlay-bg: rgba(0,0,0,0.4);
+    --header-overlay-color: transparent;
+
+    /* === Custom Cursor ===*/
+    --ICON-ZOOM-IN: url( "/theme/icons/icon-zoom-in.svg" );
+    --ICON-ZOOM-OUT: url( "/theme/icons/icon-zoom-out.svg" );
+
+    /* === Custom Icons ===*/
+    
+    
+      
+      --ICON-ADD-BAG: url( "/theme/icons/icon-add-bag.svg" );
+      --ICON-ADD-CART: url( "/theme/icons/icon-add-cart.svg" );
+      --ICON-ARROW-LEFT: url( "/theme/icons/icon-nav-arrow-left.svg" );
+      --ICON-ARROW-RIGHT: url( "/theme/icons/icon-nav-arrow-right.svg" );
+      --ICON-SELECT: url("/theme/icons/icon-select.svg");
+    
+
+    --PRODUCT-GRID-ASPECT-RATIO: 150.0%;
+
+    /* === Typography — rem-based scale, base 16px === */
+    /* Heading size slots map to H1-H7 per design spec */
+    --FONT-HEADING-MINI: 0.875rem;         /* H7 - 14px */
+    --FONT-HEADING-X-SMALL: 1rem;          /* H6 - 16px */
+    --FONT-HEADING-SMALL: 1.25rem;         /* H5 - 20px */
+    --FONT-HEADING-MEDIUM: 1.875rem;       /* H3 - 30px */
+    --FONT-HEADING-LARGE: 2.5rem;          /* H2 - 40px */
+    --FONT-HEADING-X-LARGE: 3rem;          /* H1 - 48px (hero) */
+
+    /* Mobile uses same scale — spec is single-scale */
+    --FONT-HEADING-MINI-MOBILE: 0.875rem;
+    --FONT-HEADING-X-SMALL-MOBILE: 1rem;
+    --FONT-HEADING-SMALL-MOBILE: 1.25rem;
+    --FONT-HEADING-MEDIUM-MOBILE: 1.875rem;
+    --FONT-HEADING-LARGE-MOBILE: 2.5rem;
+    --FONT-HEADING-X-LARGE-MOBILE: 3rem;
+
+    /* Font stacks — hard-coded to self-hosted @font-face families in custom.css.
+       Theme-picker settings (type_base_font, type_header_font, etc.) are ignored. */
+    --FONT-STACK-BODY: "manropelight", sans-serif;
+    --FONT-STYLE-BODY: normal;
+    --FONT-WEIGHT-BODY: normal;
+    --FONT-WEIGHT-BODY-BOLD: normal;
+
+    --LETTER-SPACING-BODY: 0.0em;
+
+    --FONT-STACK-HEADING: "clash_displaymedium", serif;
+    --FONT-WEIGHT-HEADING: normal;
+    --FONT-STYLE-HEADING: normal;
+
+    --FONT-UPPERCASE-HEADING: uppercase;
+    --LETTER-SPACING-HEADING: 0.0em;
+
+    --FONT-STACK-SUBHEADING: "clash_displaymedium", serif;
+    --FONT-WEIGHT-SUBHEADING: normal;
+    --FONT-STYLE-SUBHEADING: normal;
+    --FONT-SIZE-SUBHEADING-DESKTOP: 1rem;
+    --FONT-SIZE-SUBHEADING-MOBILE: 1rem;
+
+    --FONT-UPPERCASE-SUBHEADING: uppercase;
+    --LETTER-SPACING-SUBHEADING: 0.0em;
+
+    --FONT-STACK-NAV: "clash_displayregular", serif;
+    --FONT-WEIGHT-NAV: normal;
+    --FONT-WEIGHT-NAV-BOLD: normal;
+    --FONT-STYLE-NAV: normal;
+    --FONT-SIZE-NAV: 1rem;
+
+
+    --LETTER-SPACING-NAV: 0.0em;
+
+    /* Base is kept in px because it defines the rem root */
+    --FONT-SIZE-BASE: 16px;
+
+    /* === Parallax ===*/
+    --PARALLAX-STRENGTH-MIN: 120.0%;
+    --PARALLAX-STRENGTH-MAX: 130.0%;--COLUMNS: 4;
+    --COLUMNS-MEDIUM: 3;
+    --COLUMNS-SMALL: 2;
+    --COLUMNS-MOBILE: 1;--LAYOUT-OUTER: 50px;
+      --LAYOUT-GUTTER: 32px;
+      --LAYOUT-OUTER-MEDIUM: 30px;
+      --LAYOUT-GUTTER-MEDIUM: 22px;
+      --LAYOUT-OUTER-SMALL: 16px;
+      --LAYOUT-GUTTER-SMALL: 16px;--base-animation-delay: 0ms;
+    --line-height-normal: 1.375; /* Equals to line-height: normal; */--SIDEBAR-WIDTH: 288px;
+      --SIDEBAR-WIDTH-MEDIUM: 258px;--DRAWER-WIDTH: 380px;--ICON-STROKE-WIDTH: 1px;
+
+    /* === Button General ===*/
+    --BTN-FONT-STACK: "manropemedium", sans-serif;
+    --BTN-FONT-WEIGHT: normal;
+    --BTN-FONT-STYLE: normal;
+    --BTN-FONT-SIZE: 0.75rem;                 /* 12px per spec */
+    --BTN-SIZE-SMALL: 7px;   /* padding — leave configurable */
+    --BTN-SIZE-MEDIUM: 12px;
+    --BTN-SIZE-LARGE: 16px;
+
+    --BTN-FONT-SIZE-BODY: 0.75rem;
+
+    --BTN-LETTER-SPACING: 0.125em;
+    --BTN-UPPERCASE: uppercase;
+    --BTN-TEXT-ARROW-OFFSET: -1px;
+
+    /* === Button White ===*/
+    --COLOR-TEXT-BTN-BG-WHITE: #fff;
+    --COLOR-TEXT-BTN-BORDER-WHITE: #fff;
+    --COLOR-TEXT-BTN-WHITE: #000;
+    --COLOR-TEXT-BTN-WHITE-A70: rgba(255, 255, 255, 0.7);
+    --COLOR-TEXT-BTN-BG-WHITE-BRIGHTER: #f2f2f2;
+
+    /* === Button Black ===*/
+    --COLOR-TEXT-BTN-BG-BLACK: #000;
+    --COLOR-TEXT-BTN-BORDER-BLACK: #000;
+    --COLOR-TEXT-BTN-BLACK: #fff;
+    --COLOR-TEXT-BTN-BLACK-A70: rgba(0, 0, 0, 0.7);
+    --COLOR-TEXT-BTN-BG-BLACK-BRIGHTER: #0d0d0d;
+
+    /* === Swatch Size ===*/
+    --swatch-size-filters: 1.15rem;
+    --swatch-size-product: 2.2rem;
+  }
+
+  /* === Backdrop ===*/
+  ::backdrop {
+    --underlay-opacity: 1;
+    --underlay-bg: rgba(0,0,0,0.4);
+  }
+
+  /* === Gray background on Product grid items ===*/
+  
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: inherit;
+  }
+
+  * { -webkit-font-smoothing: antialiased; }
+
+  html {
+    box-sizing: border-box;
+    font-size: var(--FONT-SIZE-BASE);
+  }
+
+  html,
+  body { min-height: 100%; }
+
+  body {
+    position: relative;
+    min-width: 320px;
+    font-size: var(--FONT-SIZE-BASE);
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+  }
+
+:root {
+    --yellow: #ffff00;--wine: #533230;--wild-blue: #677692;--white: #ffffff;--white: #ffffff;--wheat: #f5deb3;--violet: #ee82ee;--vert: #489c4a;--velvet-sapphire: #283151;--turquoise: #40e0d0;--tortoise: #765515;--tomato: #ff6347;--tile: #b9b6a1;--thistle: #d8bfd8;--terra: #b7a282;--teal: #008080;--tan: #d2b48c;--sweet-rose: #d2ada4;--swan-white: #cfc9b4;--sterling-silver: #bfaca6;--steelblue: #4682b4;--soft-grey: #7d6f6f;--snow: #dddddd;--slate-grey: #708090;--slate-gray: #708090;--slate-blue: #6a5acd;--slate: #4f4f4f;--sky-blue: #87ceeb;--sky: #4cbbb8;--silver: #c0c0c0;--silk: #d1c4bb;--sienna: #9f6a51;--shadow: #5c534f;--seashell: #fff5ee;--sea-green: #2e8b57;--sand: #e0c389;--sand: #d3b198;--salmon: #fa8072;--rust: #b7410e;--russet: #80461B;--ruby: #e32040;--ruby: #913d39;--royal-blue: #4169e1;--rosy-haze: #ab6f6a;--rosewater: #8b7072;--rose-gold: #cf9fa6;--red: #e52824;--purple: #800080;--pure-white: #e5d7c4;--pop: #e43e23;--plum: #8a3340;--pistachio: #b7c2c3;--pink: #ffc0cb;--petal-pink: #eac3b5;--petal-pin: #dbc6c7;--peru: #cd853f;--peel: #ffd322;--orchid: #da70d6;--orange: #ffa500;--onyx: #323737;--olive-glow: #696653;--olive: #40483f;--oak: #4B2D0B;--nude: #d1bfb2;--nude: #E3BC9A;--navy: #000080;--natural-wood: #84715a;--natural: #b7ac9a;--muted-rose: #af8a7e;--muted-blue: #8389a5;--mulberry: #5d1421;--mud: #4a342c;--moss: #40592f;--moccasin: #ffe4b5;--mint-cream: #f5fffa;--mint: #b6e4d0;--milk: #f6f2e8;--midnight: #383863;--mauve: #e0b0ff;--maroon: #6B415B;--magenta: #ff00ff;--linen: #faf0e6;--lime-green: #32cd32;--lime: #00ff00;--light-pink: #ffb6c1;--light-grey: #d3d3d3;--light-green: #90ee90;--light-gray: #d3d3d3;--light-cyan: #e0ffff;--light-coral: #f08080;--light-blue: #add8e6;--lavender: #e6e6fa;--khaki: #f0e68c;--jet-black: #080705;--jet: #000000;--jade: #1b5c1d;--ivy-green: #789690;--ivory: #f5ecda;--ivory: #f2efe9;--indigo-ink: #395076;--indigo: #4b0082;--hot-pink: #ff69b4;--hot: #ff0073;--honeydew: #f0fff0;--honey-amber: #a5806d;--gum: #eb5799;--grey: #808080;--green: #008000;--gray: #808080;--gold: #D4AF37;--gainsboro: #dcdcdc;--fuchsia: #ff00ff;--evergreen: #224f52;--espresso-quartz: #9a9881;--dried-palm: #a39d82;--dried-lime: #7d7017;--dirt: #a54400;--deep-pink: #ff1493;--dash: #234d90;--dark-violet: #9400d3;--dark-salmon: #e9967a;--dark-red: #8b0000;--dark-orange: #ff8c00;--dark-khaki: #bdb76b;--dark-grey: #a9a9a9;--dark-green: #006400;--dark-gray: #a9a9a9;--dark-cyan: #008b8b;--dark-blue: #00008b;--cyan: #00ffff;--crimson: #dc143c;--crema: #98816b;--cream: #ddd7cb;--cornsilk: #fff8dc;--coral: #ff7f50;--cool-grey: #b9c1c9;--coco-brown: #8e7062;--coal: #060d11;--clay: #a87d6d;--cinnabark: #864139;--chocolate: #4D3417;--chestnut-brown: #864139;--chartreuse: #7fff00;--charcoal-grey: #524742;--camel: #aa7452;--brown: #804020;--bone: #dedbbf;--blue-opal: #8798a0;--blue: #1d5caa;--black: #000000;--bisque: #ffe4c4;--berry: #c7397a;--beige: #AC9362;--azure: #f0ffff;--auburn: #954941;--ash: #a3a3a3;--aquamarine: #7fffd4;--aqua: #00ffff;--almond: #aa9d8b;--alabaster: #e8e7df;--acrylic-purple: #e0b0ff;--abstract-wood: #b18051;--peony: #d49cbf;--sepia: #bc7848;--chai: #ad9a90;--peacock: #047473;--amethyst: #bfb4d4;--ink: #232425;--citrine: #d3ba1f;--cocoa: #533027;--chili: #e11c2f;--forest-green: #09231d;--denim: #5275B1;--raven: #000;--oat-milk: #E0DBCE;--lilac: #e6bfe7;--chestnut: #954535;--chateau-gray: #B8B2A9;--oat: #d1b399;--taupe: #AD8E75;--butter-yellow: #F5E8AA;--light-blue: #AECCE4;--truffle: #9F8578;--olive: #585805;--oak: #362310;--charcoal: #36454F;--rouge: #7B0005;--fig: #532E3B;--gingerbread: #9F5529;--chartreuse: #AEBF37;--garnet: #D13734;--mink: #978379;--champagne: #F7E7CE;--walnut: #773F1A;--forest: #002D04;--moss: #8A9A5B;--berry: #990F4B;--swan-gray: #BDB4B3;--buttercream: #FCEED1;--ballet-rose: #D3ADB1;--coconut: #F0EDE4;
+  }
+  .swatches {
+    --yellow: #ffff00;--wine: #533230;--wild-blue: #677692;--white: #ffffff;--white: #ffffff;--wheat: #f5deb3;--violet: #ee82ee;--vert: #489c4a;--velvet-sapphire: #283151;--turquoise: #40e0d0;--tortoise: #765515;--tomato: #ff6347;--tile: #b9b6a1;--thistle: #d8bfd8;--terra: #b7a282;--teal: #008080;--tan: #d2b48c;--sweet-rose: #d2ada4;--swan-white: #cfc9b4;--sterling-silver: #bfaca6;--steelblue: #4682b4;--soft-grey: #7d6f6f;--snow: #dddddd;--slate-grey: #708090;--slate-gray: #708090;--slate-blue: #6a5acd;--slate: #4f4f4f;--sky-blue: #87ceeb;--sky: #4cbbb8;--silver: #c0c0c0;--silk: #d1c4bb;--sienna: #9f6a51;--shadow: #5c534f;--seashell: #fff5ee;--sea-green: #2e8b57;--sand: #e0c389;--sand: #d3b198;--salmon: #fa8072;--rust: #b7410e;--russet: #80461B;--ruby: #e32040;--ruby: #913d39;--royal-blue: #4169e1;--rosy-haze: #ab6f6a;--rosewater: #8b7072;--rose-gold: #cf9fa6;--red: #e52824;--purple: #800080;--pure-white: #e5d7c4;--pop: #e43e23;--plum: #8a3340;--pistachio: #b7c2c3;--pink: #ffc0cb;--petal-pink: #eac3b5;--petal-pin: #dbc6c7;--peru: #cd853f;--peel: #ffd322;--orchid: #da70d6;--orange: #ffa500;--onyx: #323737;--olive-glow: #696653;--olive: #40483f;--oak: #4B2D0B;--nude: #d1bfb2;--nude: #E3BC9A;--navy: #000080;--natural-wood: #84715a;--natural: #b7ac9a;--muted-rose: #af8a7e;--muted-blue: #8389a5;--mulberry: #5d1421;--mud: #4a342c;--moss: #40592f;--moccasin: #ffe4b5;--mint-cream: #f5fffa;--mint: #b6e4d0;--milk: #f6f2e8;--midnight: #383863;--mauve: #e0b0ff;--maroon: #6B415B;--magenta: #ff00ff;--linen: #faf0e6;--lime-green: #32cd32;--lime: #00ff00;--light-pink: #ffb6c1;--light-grey: #d3d3d3;--light-green: #90ee90;--light-gray: #d3d3d3;--light-cyan: #e0ffff;--light-coral: #f08080;--light-blue: #add8e6;--lavender: #e6e6fa;--khaki: #f0e68c;--jet-black: #080705;--jet: #000000;--jade: #1b5c1d;--ivy-green: #789690;--ivory: #f5ecda;--ivory: #f2efe9;--indigo-ink: #395076;--indigo: #4b0082;--hot-pink: #ff69b4;--hot: #ff0073;--honeydew: #f0fff0;--honey-amber: #a5806d;--gum: #eb5799;--grey: #808080;--green: #008000;--gray: #808080;--gold: #D4AF37;--gainsboro: #dcdcdc;--fuchsia: #ff00ff;--evergreen: #224f52;--espresso-quartz: #9a9881;--dried-palm: #a39d82;--dried-lime: #7d7017;--dirt: #a54400;--deep-pink: #ff1493;--dash: #234d90;--dark-violet: #9400d3;--dark-salmon: #e9967a;--dark-red: #8b0000;--dark-orange: #ff8c00;--dark-khaki: #bdb76b;--dark-grey: #a9a9a9;--dark-green: #006400;--dark-gray: #a9a9a9;--dark-cyan: #008b8b;--dark-blue: #00008b;--cyan: #00ffff;--crimson: #dc143c;--crema: #98816b;--cream: #ddd7cb;--cornsilk: #fff8dc;--coral: #ff7f50;--cool-grey: #b9c1c9;--coco-brown: #8e7062;--coal: #060d11;--clay: #a87d6d;--cinnabark: #864139;--chocolate: #4D3417;--chestnut-brown: #864139;--chartreuse: #7fff00;--charcoal-grey: #524742;--camel: #aa7452;--brown: #804020;--bone: #dedbbf;--blue-opal: #8798a0;--blue: #1d5caa;--black: #000000;--bisque: #ffe4c4;--berry: #c7397a;--beige: #AC9362;--azure: #f0ffff;--auburn: #954941;--ash: #a3a3a3;--aquamarine: #7fffd4;--aqua: #00ffff;--almond: #aa9d8b;--alabaster: #e8e7df;--acrylic-purple: #e0b0ff;--abstract-wood: #b18051;--peony: #d49cbf;--sepia: #bc7848;--chai: #ad9a90;--peacock: #047473;--amethyst: #bfb4d4;--ink: #232425;--citrine: #d3ba1f;--cocoa: #533027;--chili: #e11c2f;--forest-green: #09231d;--denim: #5275B1;--raven: #000;--oat-milk: #E0DBCE;--lilac: #e6bfe7;--chestnut: #954535;--chateau-gray: #B8B2A9;--oat: #d1b399;--taupe: #AD8E75;--butter-yellow: #F5E8AA;--light-blue: #AECCE4;--truffle: #9F8578;--olive: #585805;--oak: #362310;--charcoal: #36454F;--rouge: #7B0005;--fig: #532E3B;--gingerbread: #9F5529;--chartreuse: #AEBF37;--garnet: #D13734;--mink: #978379;--champagne: #F7E7CE;--walnut: #773F1A;--forest: #002D04;--moss: #8A9A5B;--berry: #990F4B;--swan-gray: #BDB4B3;--buttercream: #FCEED1;--ballet-rose: #D3ADB1;--coconut: #F0EDE4;
+  }
