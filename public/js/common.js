@@ -234,7 +234,21 @@
     });
   }
 
+  async function pruneCart() {
+    const items = cart.read();
+    if (!items.length) return;
+    try {
+      const found = await api(`/api/products?ids=${items.map((i) => encodeURIComponent(i.id)).join(",")}`);
+      const known = new Set(found.map((p) => p.id));
+      const kept = items.filter((i) => known.has(i.id));
+      if (kept.length !== items.length) cart.write(kept);
+    } catch {
+      /* keep the bag as is when offline */
+    }
+  }
+
   document.addEventListener("cart:change", updateCartCount);
+  pruneCart();
   window.addEventListener("storage", (e) => e.key === CART_KEY && updateCartCount());
 
   const ready = getSettings()
