@@ -1,7 +1,7 @@
 const { esc, categoryUrl, whatsappLink } = require("./html");
 const { ICONS } = require("./icons");
 
-const LOGO_WHITE = "/images/brand/lday-logo-white.png";
+const LOGO = "/images/brand/lday-logo-black.png";
 
 function navItems(settings) {
   const categories = (settings.categories || []).map((c) => [c, categoryUrl(c)]);
@@ -18,7 +18,7 @@ function announcement(settings) {
   if (!messages.length) return "";
   return `
 <div class="shopify-section shopify-section-group-group-header page-announcement">
-  <div class="announcement__wrapper announcement__wrapper--top color-scheme-3" style="--PT: 0px; --PB: 0px; --text-size: var(--font-body-small); --text-align: center; --justify-content: center;">
+  <div class="announcement__wrapper announcement__wrapper--top color-scheme-1 lday-band lday-band--announcement" style="--PT: 0px; --PB: 0px; --text-size: var(--font-body-small); --text-align: center; --justify-content: center;">
     <div class="announcement__bar-outer section-padding" style="--padding-scrolling: 10px;">
       <div class="announcement__bar-holder">
         <div class="announcement__slide announcement__bar lday-announcement">
@@ -34,7 +34,7 @@ function announcement(settings) {
 function logo(settings, eager = true) {
   return `
   <div class="header__logo header__logo--image">
-    <a class="header__logo__link" href="/" aria-label="${esc(settings.shopName)}"><figure class="logo__img logo__img--color image-wrapper lazy-image" style="--aspect-ratio: 2.3490;"><img src="${LOGO_WHITE}" alt="${esc(settings.shopName)} logo" width="902" height="384" loading="${eager ? "eager" : "lazy"}"></figure></a>
+    <a class="header__logo__link" href="/" aria-label="${esc(settings.shopName)}"><figure class="logo__img logo__img--color image-wrapper lazy-image" style="--aspect-ratio: 2.3490;"><img src="${LOGO}" alt="${esc(settings.shopName)} logo" width="902" height="384" loading="${eager ? "eager" : "lazy"}"></figure></a>
   </div>`;
 }
 
@@ -228,16 +228,16 @@ function footer(settings) {
 </details>`;
 
   const contactCta = wa
-    ? `<a class="btn btn--full btn--white btn--solid" href="${esc(wa)}" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>`
+    ? `<a class="btn btn--full btn--primary btn--solid" href="${esc(wa)}" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>`
     : settings.instagramUrl
-      ? `<a class="btn btn--full btn--white btn--solid" href="${esc(settings.instagramUrl)}" target="_blank" rel="noopener"><span>Message on Instagram</span></a>`
+      ? `<a class="btn btn--full btn--primary btn--solid" href="${esc(settings.instagramUrl)}" target="_blank" rel="noopener"><span>Message on Instagram</span></a>`
       : "";
 
   return `
 <div class="shopify-section shopify-section-group-group-footer">
 <style>.site-footer-wrapper { --PT: 75px; --PB: 30px; --item-count: 4; }
   .shopify-section-group-group-footer { --border: #212121; }</style>
-<footer class="site-footer-wrapper section-padding color-scheme-3">
+<footer class="site-footer-wrapper section-padding color-scheme-1 lday-band lday-band--footer">
   <div class="site-footer wrapper--full-padded">
     <collapsible-elements>
       <div class="footer__blocks">
@@ -272,12 +272,12 @@ function footer(settings) {
 </footer>
 </div>
 <div class="shopify-section shopify-section-group-group-footer">
-<section class="anchor-logo section-padding color-scheme-3" style="--PT: 60px; --PB: 30px;">
+<section class="anchor-logo section-padding color-scheme-1 lday-band" style="--PT: 60px; --PB: 30px;">
   <div class="wrapper--full-padded">
-    <a href="/" class="anchor-logo__link" aria-label="${esc(settings.shopName)}"><figure class="image-wrapper lazy-image" style="--aspect-ratio: 2.3490;"><img src="${LOGO_WHITE}" alt="${esc(settings.shopName)} logo" width="902" height="384" loading="lazy"></figure></a>
+    <a href="/" class="anchor-logo__link" aria-label="${esc(settings.shopName)}"><figure class="image-wrapper lazy-image" style="--aspect-ratio: 2.3490;"><img src="${LOGO}" alt="${esc(settings.shopName)} logo" width="902" height="384" loading="lazy"></figure></a>
   </div>
 </section>
-<div class="lday-footer-bottom color-scheme-3">
+<div class="lday-footer-bottom color-scheme-1 lday-band">
   <div class="wrapper--full-padded body-x-small">
     <span>&copy; ${year} ${esc(settings.shopName)}</span>
     <span>${esc(settings.tagline)}</span>

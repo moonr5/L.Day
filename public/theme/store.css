@@ -4,8 +4,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--lday-ink, #0b0b0b);
-  color: var(--lday-ivory, #f8f5ef);
+  background: linear-gradient(160deg, var(--lday-parchment) 0%, var(--lday-linen) 100%);
+  color: var(--lday-gold-deep);
 }
 
 .lday-placeholder span {
@@ -60,7 +60,17 @@
   justify-content: center;
   min-height: min(78vh, 720px);
   padding: 80px var(--outer, 24px) 60px;
-  background: var(--lday-ink, #0b0b0b);
+  background:
+    radial-gradient(ellipse at 50% 38%, var(--lday-ivory) 0%, rgba(var(--lday-ivory-rgb), 0) 62%),
+    linear-gradient(180deg, var(--lday-champagne) 0%, var(--lday-linen) 100%);
+}
+
+.lday-hero--plain .slideshow__slide::before {
+  content: "";
+  position: absolute;
+  inset: 22px;
+  border: 1px solid rgba(var(--lday-gold-rgb), 0.45);
+  pointer-events: none;
 }
 
 .lday-hero__mark img {
@@ -88,7 +98,7 @@
 
 .lday-hero--plain .hero__description {
   margin-bottom: 28px;
-  color: #b3ada3;
+  color: var(--lday-gold-deep);
   font-size: 0.8rem;
   letter-spacing: 0.3em;
   text-transform: uppercase;
@@ -144,10 +154,23 @@
   text-transform: uppercase;
 }
 
+.lday-filters .btn--outline {
+  --btn-border: var(--lday-hairline);
+}
+
+@media (hover: hover) {
+  .lday-filters .btn--outline:hover {
+    --btn-border-hover: var(--lday-ink);
+  }
+}
+
 .lday-filters__sort select {
   min-width: 190px;
-  padding: 10px 36px 10px 12px;
-  border: 1px solid var(--COLOR-BORDER);
+  min-height: 40px;
+  padding: 10px 36px 10px 14px;
+  border: 1px solid var(--lday-hairline);
+  cursor: pointer;
+  transition: border-color 0.3s ease;
   background: var(--COLOR-BG) url("/theme/icons/icon-select.svg") no-repeat right 10px center / 14px;
   color: var(--COLOR-TEXT);
   font: inherit;
@@ -227,6 +250,13 @@
   gap: 12px;
 }
 
+@media only screen and (max-width: 749px) {
+  .cart__item__price {
+    margin-left: 0;
+    padding-left: 0;
+  }
+}
+
 .cart__item__image .lazy-image,
 .cart__item__image figure {
   height: 100%;
@@ -240,12 +270,21 @@
 }
 
 .cart__field {
+  box-sizing: border-box;
   width: 100%;
-  padding: 10px 12px;
-  border: 1px solid var(--COLOR-BORDER);
-  background: var(--COLOR-BG);
+  padding: 13px 14px;
+  border: 1px solid var(--lday-hairline);
+  background: #fff;
   color: var(--COLOR-TEXT);
   font: inherit;
+  transition: border-color 0.3s ease;
+}
+
+.cart__field:focus,
+.lday-filters__sort select:hover,
+.lday-filters__sort select:focus {
+  border-color: var(--lday-gold);
+  outline: none;
 }
 
 .cart__note {
@@ -262,17 +301,23 @@
   display: inline-flex;
   align-items: center;
   margin: 8px 0;
-  border: 1px solid var(--COLOR-BORDER);
+  border: 1px solid var(--lday-hairline);
 }
 
 .lday-qty button {
-  width: 36px;
-  height: 36px;
+  width: 40px;
+  height: 40px;
   border: 0;
   background: none;
   color: inherit;
   font-size: 1rem;
   cursor: pointer;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.lday-qty button:not(:disabled):hover {
+  background: var(--lday-parchment);
+  color: var(--lday-gold-deep);
 }
 
 .lday-qty button:disabled {
@@ -286,12 +331,22 @@
 }
 
 .lday-link-btn {
-  padding: 0;
+  padding: 4px 0;
   border: 0;
   background: none;
-  color: inherit;
+  color: var(--COLOR-TEXT-LIGHT);
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
   text-decoration: underline;
+  text-decoration-color: rgba(var(--lday-gold-rgb), 0.6);
+  text-underline-offset: 5px;
   cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.lday-link-btn:hover {
+  color: var(--lday-gold-deep);
 }
 
 .lday-notice {
@@ -299,7 +354,6 @@
   color: #9b2c2c;
 }
 
-/* Footer copyright row. */
 .cart__item .lday-placeholder span {
   font-size: 0.75rem;
   letter-spacing: 0.2em;
@@ -321,6 +375,7 @@
   }
 }
 
+/* Footer copyright row. */
 .lday-footer-bottom {
   padding: 18px 0 28px;
   border-top: 1px solid var(--COLOR-BORDER);
@@ -343,9 +398,11 @@
   bottom: 24px;
   z-index: 1000;
   max-width: calc(100vw - 32px);
-  padding: 14px 22px;
-  background: var(--lday-ink, #0b0b0b);
-  color: var(--lday-ivory, #f8f5ef);
+  padding: 16px 26px;
+  border-top: 1px solid var(--lday-gold);
+  background: var(--lday-ink);
+  color: var(--lday-ivory);
+  box-shadow: 0 20px 40px -20px rgba(var(--lday-ink-rgb), 0.5);
   letter-spacing: 0.06em;
   opacity: 0;
   transform: translate(-50%, 12px);

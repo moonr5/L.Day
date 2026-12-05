@@ -1,15 +1,20 @@
 /* L.DAY brand layer: loaded after the theme styles and overrides its color schemes and type. */
 
 :root {
-  --lday-ink: #0b0b0b;
-  --lday-ink-rgb: 11, 11, 11;
-  --lday-charcoal: #1c1b19;
-  --lday-ivory: #f8f5ef;
-  --lday-ivory-rgb: 248, 245, 239;
-  --lday-parchment: #efe9df;
-  --lday-linen: #e6dfd2;
-  --lday-stone: #8a8379;
-  --lday-hairline: #d9d2c5;
+  --lday-ink: #2a201b;
+  --lday-ink-rgb: 42, 32, 27;
+  --lday-charcoal: #3b2e26;
+  --lday-ivory: #fbf8f3;
+  --lday-ivory-rgb: 251, 248, 243;
+  --lday-parchment: #f3ece1;
+  --lday-linen: #eadfcd;
+  --lday-champagne: #efe5d5;
+  --lday-champagne-rgb: 239, 229, 213;
+  --lday-gold: #b08f5f;
+  --lday-gold-rgb: 176, 143, 95;
+  --lday-gold-deep: #8a6b3f;
+  --lday-stone: #7f7367;
+  --lday-hairline: #e2d6c3;
 
   --FONT-STACK-BODY: "Jost", "Helvetica Neue", Arial, sans-serif;
   --FONT-WEIGHT-BODY: 300;
@@ -32,9 +37,16 @@
   --BTN-FONT-WEIGHT: 400;
   --BTN-LETTER-SPACING: 0.24em;
 
-  --COLOR-HEADER-LINK: var(--lday-ivory);
-  --COLOR-HEADER-LINK-HOVER: var(--lday-ivory);
-  --COLOR-MENU-BG: var(--lday-ink);
+  --COLOR-HEADER-LINK: var(--lday-ink);
+  --COLOR-HEADER-LINK-HOVER: var(--lday-gold-deep);
+  --COLOR-MENU-BG: var(--lday-ivory);
+
+  --COLOR-SALE-BG: var(--lday-gold-deep);
+  --COLOR-SALE-TEXT: var(--lday-ivory);
+  --COLOR-SOLD-BG: var(--lday-stone);
+  --COLOR-SOLD-TEXT: var(--lday-ivory);
+  --COLOR-BADGE-BG: rgba(var(--lday-ivory-rgb), 0.92);
+  --COLOR-BADGE-TEXT: var(--lday-ink);
   --COLOR-SUBMENU-BG: var(--lday-ivory);
   --COLOR-SUBMENU-LINK: var(--lday-ink);
   --COLOR-SUBMENU-LINK-HOVER: rgba(var(--lday-ink-rgb), 0.6);
@@ -97,18 +109,31 @@
 .color-scheme-2, .color-scheme-7 {
   --COLOR-BG-GRADIENT: var(--lday-parchment);
   --COLOR-BG: var(--lday-parchment);
-  --COLOR-BG-RGB: 239, 233, 223;
-  --COLOR-BG-TRANSPARENT: rgba(239, 233, 223, 0);
+  --COLOR-BG-RGB: 243, 236, 225;
+  --COLOR-BG-TRANSPARENT: rgba(243, 236, 225, 0);
 }
 
 .color-scheme-4, .color-scheme-5, .color-scheme-8 {
   --COLOR-BG-GRADIENT: var(--lday-linen);
   --COLOR-BG: var(--lday-linen);
-  --COLOR-BG-RGB: 230, 223, 210;
-  --COLOR-BG-TRANSPARENT: rgba(230, 223, 210, 0);
+  --COLOR-BG-RGB: 234, 223, 205;
+  --COLOR-BG-TRANSPARENT: rgba(234, 223, 205, 0);
 }
 
-/* Dark schemes: the logo's black with ivory type. */
+/* Champagne bands for the announcement bar, footer and plain hero. */
+.color-scheme-1.lday-band {
+  --COLOR-BG-GRADIENT: var(--lday-champagne);
+  --COLOR-BG: var(--lday-champagne);
+  --COLOR-BG-RGB: var(--lday-champagne-rgb);
+  --COLOR-BG-TRANSPARENT: rgba(var(--lday-champagne-rgb), 0);
+  --COLOR-BORDER: rgba(var(--lday-gold-rgb), 0.45);
+  --COLOR-TEXT-LIGHT: var(--lday-stone);
+  --COLOR-LINK-HOVER: var(--lday-gold-deep);
+  --bg: var(--lday-champagne);
+  background-color: var(--lday-champagne);
+}
+
+/* Dark schemes: warm espresso with ivory type. */
 .color-scheme-3, .color-scheme-11 {
   --COLOR-BG-GRADIENT: var(--lday-ink);
   --COLOR-BG: var(--lday-ink);
@@ -127,23 +152,23 @@
 
   --COLOR-TEXT: var(--lday-ivory);
   --COLOR-TEXT-HOVER: rgba(var(--lday-ivory-rgb), 0.65);
-  --COLOR-TEXT-LIGHT: #b3ada3;
+  --COLOR-TEXT-LIGHT: #c9b896;
   --COLOR-TEXT-DARK: #ffffff;
   --COLOR-TEXT-A5: rgba(var(--lday-ivory-rgb), 0.05);
   --COLOR-TEXT-A35: rgba(var(--lday-ivory-rgb), 0.35);
   --COLOR-TEXT-A50: rgba(var(--lday-ivory-rgb), 0.5);
   --COLOR-TEXT-A80: rgba(var(--lday-ivory-rgb), 0.8);
 
-  --COLOR-BORDER: #34322e;
-  --COLOR-BORDER-LIGHT: #24231f;
-  --COLOR-BORDER-DARK: #5a5650;
-  --COLOR-BORDER-HAIRLINE: #1a1917;
-  --COLOR-FOOTER-BG-HAIRLINE: #1a1917;
+  --COLOR-BORDER: rgba(var(--lday-gold-rgb), 0.35);
+  --COLOR-BORDER-LIGHT: #3f3129;
+  --COLOR-BORDER-DARK: #6b5847;
+  --COLOR-BORDER-HAIRLINE: #352821;
+  --COLOR-FOOTER-BG-HAIRLINE: #352821;
 
-  --COLOR-ACCENT: var(--lday-ivory);
-  --COLOR-ACCENT-HOVER: #ffffff;
+  --COLOR-ACCENT: var(--lday-gold);
+  --COLOR-ACCENT-HOVER: #c9a876;
   --COLOR-ACCENT-FADE: rgba(var(--lday-ivory-rgb), 0.06);
-  --COLOR-ACCENT-LIGHT: #b3ada3;
+  --COLOR-ACCENT-LIGHT: #c9b896;
 
   --BTN-PRIMARY-BG: var(--lday-ivory);
   --BTN-PRIMARY-TEXT: var(--lday-ink);
@@ -158,25 +183,49 @@
   --BTN-SECONDARY-BG-BRIGHTER: var(--lday-charcoal);
 }
 
-/* Header: black bar like the logo artwork. */
+/* Header: porcelain bar with a gold hairline, black logo. */
 .theme__header,
 .header__wrapper .theme__header,
 .header__mobile {
-  background-color: var(--lday-ink);
-  color: var(--lday-ivory);
+  background-color: rgba(var(--lday-ivory-rgb), 0.96);
+  color: var(--lday-ink);
+}
+
+.theme__header {
+  border-bottom: 1px solid rgba(var(--lday-gold-rgb), 0.4);
+}
+
+@supports (backdrop-filter: blur(1px)) {
+  .theme__header {
+    background-color: rgba(var(--lday-ivory-rgb), 0.86);
+    backdrop-filter: saturate(1.2) blur(14px);
+  }
 }
 
 .theme__header .navlink--toplevel,
 .theme__header .header__desktop__button .navlink,
 .theme__header .header__mobile__button .navlink {
-  color: var(--lday-ivory);
+  color: var(--lday-ink);
+  transition: color 0.3s ease;
+}
+
+@media (hover: hover) {
+  .theme__header .navlink--toplevel:hover,
+  .theme__header .header__desktop__button .navlink:hover {
+    color: var(--lday-gold-deep);
+  }
+}
+
+.theme__header .navlink--toplevel span:first-of-type:after,
+body .menu__item.parent:hover .navlink--toplevel .navtext:after {
+  background: var(--lday-gold);
 }
 
 .theme__header svg path,
 .theme__header svg circle,
 .theme__header .swym-header-launcher {
   stroke: currentColor;
-  color: var(--lday-ivory);
+  color: inherit;
 }
 
 .theme__header .header__dropdown,
@@ -185,8 +234,61 @@
   color: var(--lday-ink);
 }
 
+.theme__header .header__dropdown__wrapper {
+  border-top: 1px solid rgba(var(--lday-gold-rgb), 0.4);
+  box-shadow: 0 18px 40px -24px rgba(var(--lday-ink-rgb), 0.35);
+}
+
 .theme__header .header__dropdown svg path {
   stroke: currentColor;
+}
+
+/* Mobile menu: serif rows divided by gold hairlines. */
+.drawer--header .drawer__main-menu .sliderow {
+  border-bottom: 1px solid rgba(var(--lday-gold-rgb), 0.28);
+}
+
+.drawer--header .drawer__main-menu .sliderow__title {
+  font-family: var(--FONT-STACK-HEADING);
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--lday-ink);
+}
+
+/* Announcement bar: champagne strip above the header. */
+.lday-band--announcement {
+  border-bottom: 1px solid rgba(var(--lday-gold-rgb), 0.35);
+  color: var(--lday-ink);
+}
+
+/* Footer: champagne with a double gold rule along the top. */
+.lday-band--footer {
+  background-image:
+    linear-gradient(rgba(var(--lday-gold-rgb), 0.7), rgba(var(--lday-gold-rgb), 0.7)),
+    linear-gradient(rgba(var(--lday-gold-rgb), 0.35), rgba(var(--lday-gold-rgb), 0.35));
+  background-size: 100% 1px;
+  background-position: 0 0, 0 5px;
+  background-repeat: no-repeat;
+}
+
+.lday-band--footer .footer__quicklinks a,
+.lday-band--footer .footer__block--text p {
+  color: rgba(var(--lday-ink-rgb), 0.86);
+  font-weight: 400;
+}
+
+.lday-band--footer .footer__quicklinks a {
+  transition: color 0.3s ease;
+}
+
+.lday-band--footer .footer__quicklinks a:hover,
+.lday-band--footer .social-link:hover {
+  color: var(--lday-gold-deep);
+}
+
+.lday-band .anchor-logo__link img {
+  opacity: 0.9;
 }
 
 /* Typography refinements. */
@@ -292,4 +394,116 @@ html body .footer__block__title.heading-medium {
 .lday-follow__btn:hover {
   background: var(--lday-ivory);
   color: var(--lday-ink);
+}
+
+/* Buttons: one size scale, a fill that sweeps up on hover, and a gold inner frame on solid buttons. */
+.btn:not(.btn--text) {
+  --btn-radius: 0;
+  min-height: 54px;
+  padding: 0 2.75em;
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  transition: color 0.45s cubic-bezier(0.33, 0, 0, 1), border-color 0.45s cubic-bezier(0.33, 0, 0, 1);
+}
+
+.btn--small:not(.btn--text) {
+  min-height: 40px;
+  padding: 0 1.5em;
+  font-size: 0.64rem;
+  letter-spacing: 0.22em;
+}
+
+.btn--solid {
+  --btn-bg-hover: var(--lday-gold-deep);
+  --btn-border-hover: var(--lday-gold-deep);
+  --btn-text-hover: var(--lday-ivory);
+}
+
+.btn--solid:not(.btn--small)::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  z-index: 1;
+  border: 1px solid rgba(var(--lday-gold-rgb), 0.6);
+  pointer-events: none;
+  transition: inset 0.45s cubic-bezier(0.33, 0, 0, 1), border-color 0.45s ease;
+}
+
+@media (hover: hover) {
+  .btn--solid:not(.btn--small):hover::before {
+    inset: 6px;
+    border-color: rgba(var(--lday-ivory-rgb), 0.55);
+  }
+}
+
+.btn--black {
+  --btn-bg: var(--lday-ink);
+  --btn-border: var(--lday-ink);
+  --btn-text: var(--lday-ivory);
+}
+
+.btn--outline {
+  --btn-bg: transparent;
+  --btn-border: var(--COLOR-TEXT);
+  --btn-text: var(--COLOR-TEXT);
+  --btn-border-hover: var(--COLOR-TEXT);
+  --btn-text-hover: var(--COLOR-BG);
+}
+
+.btn--outline::after {
+  background-color: var(--COLOR-TEXT);
+  opacity: 1;
+}
+
+.color-scheme-3 .btn--solid,
+.color-scheme-11 .btn--solid {
+  --btn-bg-hover: var(--lday-gold);
+  --btn-border-hover: var(--lday-gold);
+  --btn-text-hover: var(--lday-ink);
+}
+
+.btn:disabled,
+.btn[disabled],
+.btn[aria-disabled="true"] {
+  --btn-bg: var(--lday-parchment);
+  --btn-border: var(--lday-hairline);
+  --btn-text: var(--lday-stone);
+  cursor: default;
+}
+
+.btn:disabled::before,
+.btn:disabled::after,
+.btn[disabled]::before,
+.btn[disabled]::after {
+  display: none;
+}
+
+.btn:focus-visible,
+.lday-link-btn:focus-visible,
+.lday-qty button:focus-visible,
+.cart__field:focus-visible,
+.lday-filters__sort select:focus-visible {
+  outline: 1px solid var(--lday-gold-deep);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .btn::before,
+  .btn::after {
+    transition: none !important;
+  }
+}
+
+/* Badges: quiet labels rather than coloured stickers. */
+.badge-box {
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.badge-box.custom-box {
+  border: 1px solid rgba(var(--lday-gold-rgb), 0.5);
 }

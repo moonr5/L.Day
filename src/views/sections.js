@@ -97,13 +97,14 @@ function productGrid(products, money) {
 }
 
 function hero(settings, image) {
+  const buttonStyle = image ? "btn--white" : "btn--primary";
   const content = `
     <div class="hero__content__wrapper frame__item align--bottom-left-desktop align--bottom-center-mobile">
       <div class="hero__content hero__content--transparent">
         <h2 class="hero__title heading-large">${esc(settings.shopName)}</h2>
         <h5 class="hero__description body-x-small">${esc(settings.tagline)}</h5>
         <div class="hero__button-group"><div class="hero__button">
-          <a class="btn btn--solid btn--white" href="/shop"><span>Shop the collection</span></a>
+          <a class="btn btn--solid ${buttonStyle}" href="/shop"><span>Shop the collection</span></a>
         </div></div>
       </div>
     </div>`;
@@ -111,11 +112,11 @@ function hero(settings, image) {
   if (!image) {
     return `
 <div class="shopify-section section-overlay-header">
-<div class="index-hero slideshow section-padding color-scheme-3 lday-hero--plain" data-section-type="slideshow" style="--PT: 0px; --PB: 0px; --hero-content-width: 100%;">
+<div class="index-hero slideshow section-padding color-scheme-1 lday-band lday-hero--plain" data-section-type="slideshow" style="--PT: 0px; --PB: 0px; --hero-content-width: 100%;">
   <div class="wrapper--full">
     <div class="slideshow__slider">
-      <div class="slideshow__slide frame is-selected" style="--text: #f8f5ef;">
-        <div class="frame__item lday-hero__mark" aria-hidden="true"><img src="/images/brand/lday-logo-white.png" alt="" width="902" height="384"></div>
+      <div class="slideshow__slide frame is-selected" style="--text: var(--lday-ink);">
+        <div class="frame__item lday-hero__mark" aria-hidden="true"><img src="/images/brand/lday-logo-black.png" alt="" width="902" height="384"></div>
         ${content}
       </div>
     </div>
