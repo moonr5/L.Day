@@ -1,3 +1,9 @@
+try {
+  process.loadEnvFile();
+} catch (err) {
+  if (err.code !== "ENOENT") throw err;
+}
+
 const config = require("./src/config");
 const { createApp } = require("./src/app");
 
